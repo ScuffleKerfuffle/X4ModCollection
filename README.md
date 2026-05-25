@@ -1,6 +1,6 @@
 # Scuffle's X4 Mod Collection
 
-This is a one-stop repository for all mods made by [Scuffle Kerfuffle](https://github.com/ScuffleKerfuffle).
+This is a one-stop repository for all X4 mods made by [Scuffle Kerfuffle](https://github.com/ScuffleKerfuffle).
 
 ## Current Mods:
 * [God Mode](ScufflesGodMode/README.md)

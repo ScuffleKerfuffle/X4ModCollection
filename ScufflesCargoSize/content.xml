@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Priority set to 91 to guarantee overriding DLC macros. -->
+<content id="cargo-size-aio-10x" name="Cargo Sizes x 10 - All-in-One" description="Increases the cargo size of transport and mining ships by x 10" author="AeonsOfTime" version="210" date="2025-06-15" save="0" enabled="1" priority="91">
+    <dependency id="ego_dlc_boron" optional="true" name="Kingdom End"/>
+    <dependency id="ego_dlc_mini_01" optional="true" name="Hyperion Pack"/>
+    <dependency id="ego_dlc_pirate" optional="true" name="Tides of Avarice"/>
+    <dependency id="ego_dlc_split" optional="true" name="Split Vendetta"/>
+    <dependency id="ego_dlc_terran" optional="true" name="Cradle of Humanity"/>
+    <dependency id="ego_dlc_timelines" optional="true" name="Timelines"/>
+
+    <text language="7" name="Cargo Sizes x 10 - All-in-One" description="Increases the cargo size of transport and mining ships by x 10" author="AeonsOfTime" />
+    <text language="33" name="Taille de cargaison x 10 - Tout-en-Un" description="Augmente la taille de la cargaison des vaisseaux de transport et des mineurs par x 10" author="AeonsOfTime" />
+    <text language="34" name="Cargo Sizes x 10 - All-in-One" description="Increases the cargo size of transport and mining ships by x 10" author="AeonsOfTime" />
+    <text language="82" name="Cargo Sizes x 10 - All-in-One" description="Increases the cargo size of transport and mining ships by x 10" author="AeonsOfTime" />
+    <text language="49" name="Frachtgrößen x 10 - All-in-One" description="Erweitert die Frachtgröße von Transport- und Bergbaufrachtschiffen um x 10" author="AeonsOfTime" />
+    <text language="44" name="Cargo Sizes x 10 - All-in-One" description="Increases the cargo size of transport and mining ships by x 10" author="AeonsOfTime" />
+    <text language="39" name="Cargo Sizes x 10 - All-in-One" description="Increases the cargo size of transport and mining ships by x 10" author="AeonsOfTime" />
+
+</content>

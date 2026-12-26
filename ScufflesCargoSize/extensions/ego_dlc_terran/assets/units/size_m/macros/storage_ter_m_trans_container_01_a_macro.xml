@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Ship: Baldric
+    Cargo multiplier: x10
+    Ship Macro File: extensions/ego_dlc_terran/assets/units/size_m/macros/ship_ter_m_trans_container_01_a_macro.xml
+    Ship Storage Macro File: extensions/ego_dlc_terran/assets/units/size_m/macros/storage_ter_m_trans_container_01_a_macro.xml
+ 
+-->
+<diff>
+    <!-- Original cargo value: 10700 -->
+    <replace sel="//macro[@name='storage_ter_m_trans_container_01_a_macro']/properties/cargo/@max">500000</replace>
+
+</diff>

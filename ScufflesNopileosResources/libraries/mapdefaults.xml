@@ -2,7 +2,17 @@
 
 <diff>
   <!-- Nopileos' Fortune cluster. Updated sunlight to 700%, which beats even Mercury at 680% -->
-  <replace sel="/defaults/dataset[@macro='Cluster_04_Sector001_macro']/properties/area">
-    <area sunlight="7" economy="0.5" security="0.5" factionlogic="false" />
-  </replace>
+	<replace sel="/defaults/dataset[@macro='Cluster_04_Sector001_macro']/properties/area/@sunlight">7</replace>
+	<add sel="/defaults/dataset[@macro='Cluster_04_Sector001_macro']/properties/area" type="@factionlogic">false</add>
+	<replace sel="/defaults/dataset[@macro='Cluster_04_Sector001_macro']/properties/resourceareas">
+		<resourceareas>
+			<resourcearea amount="4" ref="sphere_huge_ore_extreme_extreme" />
+			<resourcearea amount="4" ref="sphere_huge_silicon_extreme_extreme" />
+			<resourcearea amount="4" ref="sphere_huge_ice_extreme_extreme" />
+			<resourcearea amount="4" ref="sphere_huge_methane_extreme_extreme" />
+			<resourcearea amount="4" ref="sphere_huge_helium_extreme_extreme" />
+			<resourcearea amount="4" ref="sphere_huge_hydrogen_extreme_extreme" />
+			<resourcearea amount="2" ref="sphere_small_nividium_low_fast" />
+		</resourceareas>
+	</replace>
 </diff>

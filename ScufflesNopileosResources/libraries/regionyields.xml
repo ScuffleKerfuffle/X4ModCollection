@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <diff>
-  <add sel="/regionyields/resource[@ware='ore']/yield[@name='veryhigh']" pos="after">
-    <yield name="extreme" resourcedensity="10000" replenishtime="120" scaneffectintensity="0.3" />
-  </add>
-  <add sel="/regionyields/resource[@ware='silicon']/yield[@name='veryhigh']" pos="after">
-    <yield name="extreme" resourcedensity="10000" replenishtime="120" scaneffectintensity="0.3" />
-  </add>
-  <add sel="/regionyields/resource[@ware='ice']/yield[@name='high']" pos="after">
-    <yield name="extreme" resourcedensity="10000" replenishtime="120" scaneffectintensity="0.3" />
-  </add>
-  <add sel="/regionyields/resource[@ware='hydrogen']/yield[@name='high']" pos="after">
-    <yield name="extreme"  resourcedensity="10000" replenishtime="120" gatherspeedfactor="8.0" scaneffectintensity="0.3" />
-  </add>
-  <add sel="/regionyields/resource[@ware='helium']/yield[@name='high']" pos="after">
-    <yield name="extreme"  resourcedensity="10000" replenishtime="120" gatherspeedfactor="8.0" scaneffectintensity="0.3" />
-  </add>
-  <add sel="/regionyields/resource[@ware='methane']/yield[@name='high']" pos="after">
-    <yield name="extreme"  resourcedensity="10000" replenishtime="120" gatherspeedfactor="8.0" scaneffectintensity="0.3" />
-  </add>
+	<!-- Updated for 9.0. They really changed how this stuff works. Honestly so much cleaner this way. -->
+	<add sel="/regionyields/yields/yield[@id='veryhigh']" pos="after">
+		<yield id="extreme" tag="extreme" scaneffect="scfx_dynamic_highyield_01" scaneffectamount="5" scaneffectintensity="1.0">
+			<ware id="ore"           yield="10000000" respawndelay="10" />
+			<ware id="silicon"       yield="10000000" respawndelay="10" />
+			<ware id="ice"           yield="10000000" respawndelay="10" />
+			<ware id="nividium"      yield="250000"   respawndelay="60" />
+			<ware id="hydrogen"      yield="10000000" respawndelay="10" />
+			<ware id="helium"        yield="10000000" respawndelay="10" />
+			<ware id="methane"       yield="10000000" respawndelay="10" />
+			<ware id="rawscrap"      yield="10000000" respawndelay="10" />
+			<ware id="rawkhaakscrap" yield="10000000" respawndelay="10" />
+		</yield>
+	</add>
+	<!-- Added an extreme gather speed because why not? -->
+	<add sel="/regionyields/gatherspeeds/gatherspeed[@id='veryfast']" pos="after">
+		<gatherspeed id="extreme" factor="8.0" rating="15" />
+	</add>
 </diff>

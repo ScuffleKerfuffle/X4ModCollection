@@ -3,22 +3,20 @@
   <replace sel="/regions/region[@name='region_cluster_04_sector_001']/fields/nebula/@resources">methane helium hydrogen</replace>
   <replace sel="/regions/region[@name='region2_cluster_04_sector_001']/fields">
     <fields>
-      <volumetricfog multiplier="0.2" medium="fog_lightbrown_base" texture="assets/textures/environments/fog_maskrnd_06_gui" lodrule="nebulafar" size="20000" sizevariation="0.4" densityfactor="0.2" rotation="360" rotationvariation="0.05" noisescale="120000" seed="2001" minnoisevalue="0.8" maxnoisevalue="1.0" distancefactor="0.750" />
-      <volumetricfog multiplier="0.2" medium="fog_greybase" texture="assets/textures/environments/fog_maskrnd_06_gui" lodrule="nebulafar" size="20000" sizevariation="0.4" densityfactor="0.05" rotation="360" rotationvariation="0.05" noisescale="120000" seed="2001" minnoisevalue="0.0" maxnoisevalue="0.20" distancefactor="1.75" />
       <nebula ref="fogpattern_v2_macro" localred="212" localgreen="225" localblue="176" localdensity="0.2075" uniformred="20" uniformgreen="21" uniformblue="17" uniformdensity="0.3" backgroundfog="false" resources="methane helium hydrogen" />
-      <asteroid groupref="asteroid_highyield_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="24000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
-      <asteroid groupref="asteroid_highyield_sil_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="24000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
+      <asteroid groupref="asteroid_highyield_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="18000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
+      <asteroid groupref="asteroid_highyield_sil_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="18000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
       <asteroid groupref="asteroid_ice_l" densityfactor="0.35" rotation="360" rotationvariation="4" noisescale="35000" seed="26041984" minnoisevalue="0.05" maxnoisevalue="0.325" />
-      <asteroid groupref="asteroid_nividium_l" densityfactor="0.1625" rotation="360" rotationvariation="4" noisescale="12000" seed="26041984" minnoisevalue="0.8" maxnoisevalue="1" />
+      <asteroid groupref="asteroid_nividium_l" densityfactor="0.1" rotation="360" rotationvariation="4" noisescale="12000" seed="26041984" minnoisevalue="0.8" maxnoisevalue="1" />
     </fields>
   </replace>
   <replace sel="/regions/region[@name='region3_cluster_04_sector_001']/fields">
     <fields>
       <nebula ref="fogpattern_v2_macro" localred="212" localgreen="225" localblue="176" localdensity="0.075" uniformred="20" uniformgreen="21" uniformblue="17" uniformdensity="0.3" backgroundfog="false" resources="methane helium hydrogen" />
-      <asteroid groupref="asteroid_highyield_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="14000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
-      <asteroid groupref="asteroid_highyield_sil_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="14000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
-      <asteroid groupref="asteroid_ice_l" densityfactor="0.4" rotation="360" rotationvariation="4" noisescale="35000" seed="26041984" minnoisevalue="0.05" maxnoisevalue="0.325" />
-      <asteroid groupref="asteroid_nividium_l" densityfactor="0.02" rotation="360" rotationvariation="4" noisescale="12000" seed="26041984" minnoisevalue="0.8" maxnoisevalue="1" />
+      <asteroid groupref="asteroid_highyield_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="18000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
+      <asteroid groupref="asteroid_highyield_sil_v1" lodrule="asteroidxl" densityfactor="0.06" rotation="360" rotationvariation="4" noisescale="18000" seed="26041984" minnoisevalue="0.55" maxnoisevalue="1" />
+      <asteroid groupref="asteroid_ice_l" densityfactor="0.35" rotation="360" rotationvariation="4" noisescale="35000" seed="26041984" minnoisevalue="0.05" maxnoisevalue="0.325" />
+      <asteroid groupref="asteroid_nividium_l" densityfactor="0.1" rotation="360" rotationvariation="4" noisescale="12000" seed="26041984" minnoisevalue="0.8" maxnoisevalue="1" />
     </fields>
   </replace>
 </diff>

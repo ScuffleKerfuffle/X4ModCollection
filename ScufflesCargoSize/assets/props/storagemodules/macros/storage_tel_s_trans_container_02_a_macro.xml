@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Ship: Raven
+    Cargo multiplier: x10
+    Ship Macro File: assets/units/size_s/macros/ship_tel_s_trans_container_02_a_macro.xml
+    Ship Storage Macro File: assets/props/storagemodules/macros/storage_tel_s_trans_container_02_a_macro.xml
+ 
+-->
+<diff>
+    <!-- Original cargo value: 2580 -->
+    <replace sel="//macro[@name='storage_tel_s_trans_container_02_a_macro']/properties/cargo/@max">25800</replace>
+
+</diff>

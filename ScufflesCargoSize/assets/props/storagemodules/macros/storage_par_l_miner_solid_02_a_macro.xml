@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Ship: Chthonios E (Mineral)
+    Cargo multiplier: x10
+    Ship Macro File: assets/units/size_l/macros/ship_par_l_miner_solid_02_a_macro.xml
+    Ship Storage Macro File: assets/props/storagemodules/macros/storage_par_l_miner_solid_02_a_macro.xml
+ 
+-->
+<diff>
+    <!-- Original cargo value: 34960 -->
+    <replace sel="//macro[@name='storage_par_l_miner_solid_02_a_macro']/properties/cargo/@max">349600</replace>
+
+</diff>

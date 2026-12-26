@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Ship: Crane E (Gas)
+    Cargo multiplier: x10
+    Ship Macro File: assets/units/size_l/macros/ship_tel_l_miner_liquid_02_a_macro.xml
+    Ship Storage Macro File: assets/props/storagemodules/macros/storage_tel_l_miner_liquid_02_a_macro.xml
+ 
+-->
+<diff>
+    <!-- Original cargo value: 54000 -->
+    <replace sel="//macro[@name='storage_tel_l_miner_liquid_02_a_macro']/properties/cargo/@max">54000</replace>
+
+</diff>

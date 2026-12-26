@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Ship: Kopis (Mineral)
+    Cargo multiplier: x10
+    Ship Macro File: extensions/ego_dlc_terran/assets/units/size_s/macros/ship_ter_s_miner_solid_01_a_macro.xml
+    Ship Storage Macro File: extensions/ego_dlc_terran/assets/units/size_s/macros/storage_ter_s_miner_solid_01_a_macro.xml
+ 
+-->
+<diff>
+    <!-- Original cargo value: 5480 -->
+    <replace sel="//macro[@name='storage_ter_s_miner_solid_01_a_macro']/properties/cargo/@max">54800</replace>
+
+</diff>

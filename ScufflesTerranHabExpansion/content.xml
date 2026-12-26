@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<content id="Scuffles_TER_Habitat_Expansion" name="Scuffle's Terran Habitat Expansion" author="Scuffle Kerfuffle" version="830" date="2025-11-04" save="0" enabled="1">
+  <text language="" description="Increases Terran habitat module capacities to match everyone else."/>
+  <dependency id="ego_dlc_terran" optional="false" name="Cradle of Humanity"/>
+</content>

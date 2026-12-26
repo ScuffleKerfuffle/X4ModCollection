@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+    Ship: Tuatara
+    Cargo multiplier: x10
+    Ship Macro File: extensions/ego_dlc_split/assets/units/size_s/macros/ship_spl_s_trans_container_01_plot_01_macro.xml
+    Ship Storage Macro File: extensions/ego_dlc_split/assets/props/storagemodules/macros/storage_spl_s_trans_container_01_a_macro.xml
+ 
+-->
+<diff>
+    <!-- Original cargo value: 1350 -->
+    <replace sel="//macro[@name='storage_spl_s_trans_container_01_a_macro']/properties/cargo/@max">13500</replace>
+
+</diff>

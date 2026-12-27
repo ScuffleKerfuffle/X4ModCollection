@@ -1,72 +1,214 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <diff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <add sel="/wares">
-    <ware id="mod_weapon_scufflekerfuffle_surfaceelement" name="{8675309,1}" description="{8675309,1}" shortname="{8675309,1}" transport="inventory" volume="1" tags="crafting equipmentmod">
-      <price min="1" average="1" max="1" />
-      <production time="10" amount="1" method="default" name="{8675309,1}">
-        <primary>
-          <ware ware="inv_bandages" amount="1" />
-        </primary>
-        <research>
-          <ware ware="research_mod_weapon_mk3" />
-        </research>
-      </production>
-    </ware>
-    <ware id="mod_weapon_scufflekerfuffle_mining" name="{8675309,2}" description="{8675309,2}" shortname="{8675309,2}" transport="inventory" volume="1" tags="crafting equipmentmod">
-      <price min="1" average="1" max="1" />
-      <production time="10" amount="1" method="default" name="{8675309,2}">
-        <primary>
-          <ware ware="inv_bandages" amount="1" />
-        </primary>
-        <research>
-          <ware ware="research_mod_weapon_mk3" />
-        </research>
-      </production>
-    </ware>
-    <ware id="mod_weapon_scufflekerfuffle_damage" name="{8675309,3}" description="{8675309,3}" shortname="{8675309,3}" transport="inventory" volume="1" tags="crafting equipmentmod">
-      <price min="1" average="1" max="1" />
-      <production time="10" amount="1" method="default" name="{8675309,3}">
-        <primary>
-          <ware ware="inv_bandages" amount="1" />
-        </primary>
-        <research>
-          <ware ware="research_mod_weapon_mk3" />
-        </research>
-      </production>
-    </ware>
-    <ware id="mod_engine_scufflekerfuffle" name="{8675309,4}" description="{8675309,4}" shortname="{8675309,4}" transport="inventory" volume="1" tags="crafting equipmentmod">
-      <price min="1" average="1" max="1" />
-      <production time="10" amount="1" method="default" name="{8675309,4}">
-        <primary>
-          <ware ware="inv_bandages" amount="1" />
-        </primary>
-        <research>
-          <ware ware="research_mod_engine_mk3" />
-        </research>
-      </production>
-    </ware>
-    <ware id="mod_ship_scufflekerfuffle" name="{8675309,5}" description="{8675309,5}" shortname="{8675309,5}" transport="inventory" volume="1" tags="crafting equipmentmod">
-      <price min="1" average="1" max="1" />
-      <production time="10" amount="1" method="default" name="{8675309,5}">
-        <primary>
-          <ware ware="inv_bandages" amount="1" />
-        </primary>
-        <research>
-          <ware ware="research_mod_ship_mk3" />
-        </research>
-      </production>
-    </ware>
-    <ware id="mod_shield_scufflekerfuffle" name="{8675309,6}" description="{8675309,6}" shortname="{8675309,6}" transport="inventory" volume="1" tags="crafting equipmentmod">
-      <price min="1" average="1" max="1" />
-      <production time="10" amount="1" method="default" name="{8675309,6}">
-        <primary>
-          <ware ware="inv_bandages" amount="1" />
-        </primary>
-        <research>
-          <ware ware="research_mod_shield_mk3" />
-        </research>
-      </production>
-    </ware>
-  </add>
+	<add sel="/wares">
+		<!--================ ORIGINAL MODS ================-->
+		<!-- WEAPONS -->
+		<ware id="mod_weapon_scufflekerfuffle_surfaceelement" name="{8675309,1}" description="{8675309,1}" shortname="{8675309,1}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,1}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+		<ware id="mod_weapon_scufflekerfuffle_mining" name="{8675309,2}" description="{8675309,2}" shortname="{8675309,2}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,2}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+		<ware id="mod_weapon_scufflekerfuffle_damage" name="{8675309,3}" description="{8675309,3}" shortname="{8675309,3}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,3}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+		<!--ENGINE-->
+		<ware id="mod_engine_scufflekerfuffle" name="{8675309,4}" description="{8675309,4}" shortname="{8675309,4}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,4}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_engine_mk3" />
+				</research>
+			</production>
+		</ware>
+		<!--SHIP-->
+		<ware id="mod_ship_scufflekerfuffle" name="{8675309,5}" description="{8675309,5}" shortname="{8675309,5}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,5}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_ship_mk3" />
+				</research>
+			</production>
+		</ware>
+		<!--SHIELD-->
+		<ware id="mod_shield_scufflekerfuffle" name="{8675309,6}" description="{8675309,6}" shortname="{8675309,6}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,6}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_shield_mk3" />
+				</research>
+			</production>
+		</ware>
+		
+		<!--================ NEW SPECIALTY MODS ================-->
+		<!-- WEAPONS -->
+		<ware id="mod_weapon_scufflekerfuffle_beam" name="{8675309,19}" description="{8675309,19}" shortname="{8675309,19}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,19}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<ware id="mod_weapon_scufflekerfuffle_projectile" name="{8675309,20}" description="{8675309,20}" shortname="{8675309,20}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,20}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<ware id="mod_weapon_scufflekerfuffle_disabler_beam" name="{8675309,21}" description="{8675309,21}" shortname="{8675309,21}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,21}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<ware id="mod_weapon_scufflekerfuffle_disabler_projectile" name="{8675309,22}" description="{8675309,22}" shortname="{8675309,22}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,22}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<ware id="mod_weapon_scufflekerfuffle_mining" name="{8675309,23}" description="{8675309,23}" shortname="{8675309,23}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,23}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_weapon_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<!-- ENGINE -->
+		<ware id="mod_engine_scufflekerfuffle_v2" name="{8675309,24}" description="{8675309,24}" shortname="{8675309,24}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,24}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_engine_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<!-- SHIPS (CHASSIS) -->
+		<ware id="mod_ship_scufflekerfuffle_vanguard" name="{8675309,25}" description="{8675309,25}" shortname="{8675309,25}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,25}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_ship_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<ware id="mod_ship_scufflekerfuffle_smuggler" name="{8675309,26}" description="{8675309,26}" shortname="{8675309,26}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,26}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_ship_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<ware id="mod_ship_scufflekerfuffle_combat_sm" name="{8675309,27}" description="{8675309,27}" shortname="{8675309,27}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,27}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_ship_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<ware id="mod_ship_scufflekerfuffle_bomber_sm" name="{8675309,28}" description="{8675309,28}" shortname="{8675309,28}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,28}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_ship_mk3" />
+				</research>
+			</production>
+		</ware>
+
+		<!-- SHIELD -->
+		<ware id="mod_shield_scufflekerfuffle_v2" name="{8675309,29}" description="{8675309,29}" shortname="{8675309,29}" transport="inventory" volume="1" tags="crafting equipmentmod">
+			<price min="1" average="1" max="1" />
+			<production time="10" amount="1" method="default" name="{8675309,29}">
+				<primary>
+					<ware ware="inv_bandages" amount="1" />
+				</primary>
+				<research>
+					<ware ware="research_mod_shield_mk3" />
+				</research>
+			</production>
+		</ware>
+	</add>
 </diff>

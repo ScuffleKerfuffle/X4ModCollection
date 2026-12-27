@@ -1,23 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<language id="44">
+<language id="7">
   <page id="8675309" voice="no">
-    <t id="1">Scuffle's Surface Element Mod</t>
-    <t id="2">Scuffle's Mining Mod</t>
-    <t id="3">Scuffle's Damage Mod</t>
-    <t id="4">Scuffle's Engine Mod</t>
-    <t id="5">Scuffle's Ship Mod</t>
-    <t id="6">Scuffle's Shield Mod</t>
-    <t id="7">Scuffle's OP Equipment Mods</t>
-    <t id="8">Automatically applies modifications when player ships were built.</t>
-    <t id="9">%s %s ships</t>
-    <t id="10">Auto-apply Mods on Build</t>
-    <t id="11">Check to automatically apply selected ship mods when this ship type is built.</t>
-    <t id="12">Mods to Apply</t>
-    <t id="13">Applies the selected modifications.</t>
-    <t id="14">--- Do not install modification ---</t>
-    <t id="15">Builder ships</t>
-    <t id="16">Combat &amp; Aux. %s ships</t>
-    <t id="17">Miner &amp; Scrapper %s ships</t>
-    <t id="18">Trader %s ships</t>
+    <t id="1">Мод Scuffle для поверхностных элементов</t>
+    <t id="2">Мод Scuffle для добычи</t>
+    <t id="3">Мод Scuffle для урона</t>
+    <t id="4">Мод Scuffle для двигателя</t>
+    <t id="5">Мод Scuffle для корабля</t>
+    <t id="6">Мод Scuffle для щита</t>
+    <t id="7">OP-моды оборудования Scuffle</t>
+    <t id="8">Автоматически применяет модификации при постройке кораблей игрока.</t>
+    <t id="9">Корабли %s %s</t>
+    <t id="10">Автоприменение модов при постройке</t>
+    <t id="11">Отметьте, чтобы автоматически применять выбранные моды к этому типу корабля при постройке.</t>
+    <t id="12">Моды для применения</t>
+    <t id="13">Применяет выбранные модификации.</t>
+    <t id="14">--- Не устанавливать модификацию ---</t>
+    <t id="15">Корабли-строители</t>
+    <t id="16">Боевые и вспомогательные корабли %s</t>
+    <t id="17">Добывающие и утилизирующие корабли %s</t>
+    <t id="18">Торговые корабли %s</t>
+    <t id="19">Мод Scuffle для лучевого оружия</t>
+    <t id="20">Мод Scuffle для снарядного оружия</t>
+    <t id="21">Мод Scuffle для отключения подсистем лучевым оружием</t>
+    <t id="22">Мод Scuffle для отключения подсистем снарядным оружием</t>
+    <t id="23">Мод Scuffle для горнодобывающего лазера</t>
+    <t id="24">Мод Scuffle для высокоскоростного двигателя</t>
+    <t id="25">Мод Scuffle Vanguard для корпуса капитального корабля</t>
+    <t id="26">Мод Scuffle Smuggler Stealth для корпуса</t>
+    <t id="27">Мод Scuffle для боевого корпуса S/M</t>
+    <t id="28">Мод Scuffle для стелс-бомбардировщика S/M</t>
+    <t id="29">Мод Scuffle для щита с быстрой перезарядкой</t>
   </page>
 </language>

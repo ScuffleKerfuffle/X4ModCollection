@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="55">
 	<page id="8675309" voice="no">
-		<t id="1">Modificação ANTIGA de Elementos de Superfície de Scuffle</t>
-		<t id="2">Modificação ANTIGA de Mineração de Scuffle</t>
-		<t id="3">Modificação ANTIGA de Dano de Scuffle</t>
-		<t id="4">Modificação ANTIGA de Motor de Scuffle</t>
-		<t id="5">Modificação ANTIGA de Casco de Scuffle</t>
-		<t id="6">Modificação ANTIGA de Escudo de Scuffle</t>
+		<t id="1">Modificação antiga de Elementos de Superfície de Scuffle</t>
+		<t id="2">Modificação antiga de Mineração de Scuffle</t>
+		<t id="3">Modificação antiga de Dano de Scuffle</t>
+		<t id="4">Modificação antiga de Motor de Scuffle</t>
+		<t id="5">Modificação antiga de Casco de Scuffle</t>
+		<t id="6">Modificação antiga de Escudo de Scuffle</t>
 		<t id="7">Modificações de Equipamento OP de Scuffle</t>
 		<t id="8">Aplica automaticamente as modificações de equipamento selecionadas quando suas naves são construídas.</t>
 		<t id="9">Naves %s %s</t>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="33">
 	<page id="8675309" voice="no">
-		<t id="1">ANCIENNE modification d'éléments de surface de Scuffle</t>
-		<t id="2">ANCIENNE modification de minage de Scuffle</t>
-		<t id="3">ANCIENNE modification de dégâts de Scuffle</t>
-		<t id="4">ANCIENNE modification de moteur de Scuffle</t>
-		<t id="5">ANCIENNE modification de coque de Scuffle</t>
-		<t id="6">ANCIENNE modification de bouclier de Scuffle</t>
+		<t id="1">Ancienne modification d'éléments de surface de Scuffle</t>
+		<t id="2">Ancienne modification de minage de Scuffle</t>
+		<t id="3">Ancienne modification de dégâts de Scuffle</t>
+		<t id="4">Ancienne modification de moteur de Scuffle</t>
+		<t id="5">Ancienne modification de coque de Scuffle</t>
+		<t id="6">Ancienne modification de bouclier de Scuffle</t>
 		<t id="7">Modifications d'équipement OP de Scuffle</t>
 		<t id="8">Applique automatiquement les modifications d'équipement sélectionnées lors de la construction de vos vaisseaux.</t>
 		<t id="9">Vaisseaux %s %s</t>

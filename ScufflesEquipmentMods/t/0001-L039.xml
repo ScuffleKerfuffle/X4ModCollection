@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="39">
 	<page id="8675309" voice="no">
-		<t id="1">VECCHIA modifica agli elementi di superficie di Scuffle</t>
-		<t id="2">VECCHIA modifica all'estrazione mineraria di Scuffle</t>
-		<t id="3">VECCHIA modifica ai danni di Scuffle</t>
-		<t id="4">VECCHIA modifica ai motori di Scuffle</t>
-		<t id="5">VECCHIA modifica allo scafo di Scuffle</t>
-		<t id="6">VECCHIA modifica agli scudi di Scuffle</t>
+		<t id="1">Vecchia modifica agli elementi di superficie di Scuffle</t>
+		<t id="2">Vecchia modifica all'estrazione mineraria di Scuffle</t>
+		<t id="3">Vecchia modifica ai danni di Scuffle</t>
+		<t id="4">Vecchia modifica ai motori di Scuffle</t>
+		<t id="5">Vecchia modifica allo scafo di Scuffle</t>
+		<t id="6">Vecchia modifica agli scudi di Scuffle</t>
 		<t id="7">Modifiche all'equipaggiamento OP di Scuffle</t>
 		<t id="8">Applica automaticamente le modifiche all'equipaggiamento selezionate quando vengono costruite le tue navi.</t>
 		<t id="9">Navi %s %s</t>

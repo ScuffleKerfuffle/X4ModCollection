@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="49">
 	<page id="8675309" voice="no">
-		<t id="1">Scuffles ALTE Oberflächenelement-Modifikation</t>
-		<t id="2">Scuffles ALTE Bergbau-Modifikation</t>
-		<t id="3">Scuffles ALTE Schadens-Modifikation</t>
-		<t id="4">Scuffles ALTE Antriebs-Modifikation</t>
-		<t id="5">Scuffles ALTE Hüllen-Modifikation</t>
-		<t id="6">Scuffles ALTE Schild-Modifikation</t>
+		<t id="1">Scuffles alte Oberflächenelement-Modifikation</t>
+		<t id="2">Scuffles alte Bergbau-Modifikation</t>
+		<t id="3">Scuffles alte Schadens-Modifikation</t>
+		<t id="4">Scuffles alte Antriebs-Modifikation</t>
+		<t id="5">Scuffles alte Hüllen-Modifikation</t>
+		<t id="6">Scuffles alte Schild-Modifikation</t>
 		<t id="7">Scuffles OP-Ausrüstungsmodifikationen</t>
 		<t id="8">Wendet ausgewählte Ausrüstungsmodifikationen beim Bau Ihrer Schiffe automatisch an.</t>
 		<t id="9">%s %s Schiffe</t>

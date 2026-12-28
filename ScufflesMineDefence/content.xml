@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<content id="ScuffleMineDefenceUnified" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle" version="900" date="2026-12-27" save="0" enabled="1">
-  <text language="7" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
-	<text language="33" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
-	<text language="34" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
-	<text language="39" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
- 	<text language="44" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
- 	<text language="49" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
- 	<text language="55" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
- 	<text language="81" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
- 	<text language="82" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
- 	<text language="86" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
- 	<text language="88" name="Anti-mine turret defence rebuilt - Unified" description="Turret modes 'Attack All Enemies' and 'Missiles First' now include hostile mines." author="Scuffle Kerfuffle"/>
+<content id="ScuffleMineDefence" name="Anti-mine turret defence rebuilt" description="Turret modes 'Attack All Enemies' and 'Shoot Missiles First' now include hostile mines." author="Scuffle Kerfuffle" version="901" date="2026-12-28" save="0" enabled="1">
+	<text language="7" name="Противоминная оборона турелей (переработанная)" description="Режимы турелей «Атаковать всех врагов» и «Сначала сбивать ракеты» теперь также нацеливаются на вражеские мины." author="Scuffle Kerfuffle" />
+	<text language="33" name="Défense antimines des tourelles refondue" description="Les modes de tourelles « Attaquer tous les ennemis » et « Tirer sur les missiles en priorité » ciblent désormais les mines hostiles." author="Scuffle Kerfuffle" />
+	<text language="34" name="Defensa antiminas de torretas reconstruida" description="Los modos de torreta «Atacar a todos los enemigos» y «Disparar primero a los misiles» ahora incluyen las minas hostiles." author="Scuffle Kerfuffle" />
+	<text language="39" name="Difesa antimine delle torrette ricostruita" description="Le modalità delle torrette «Attacca tutti i nemici» e «Spara prima ai missili» ora includono le mine ostili." author="Scuffle Kerfuffle" />
+	<text language="44" name="Anti-mine turret defence rebuilt" description="Turret modes 'Attack All Enemies' and 'Shoot Missiles First' now include hostile mines." author="Scuffle Kerfuffle" />
+	<text language="49" name="Überarbeitete Anti-Minen-Geschützturmverteidigung" description="Die Geschützturm-Modi „Alle Feinde angreifen“ und „Zuerst auf Raketen schießen“ erfassen nun auch feindliche Minen." author="Scuffle Kerfuffle" />
+	<text language="55" name="Defesa Antimina de Torres Reconstruída" description="Os modos de torre 'Atacar Todos os Inimigos' e 'Atirar em Mísseis Primeiro' agora incluem minas hostis." author="Scuffle Kerfuffle" />
+	<text language="81" name="対機雷タレット防衛リビルド" description="タレットモードの「すべての敵を攻撃」および「ミサイルを優先して攻撃」で、敵対する機雷も標的とするようになります。" author="Scuffle Kerfuffle" />
+	<text language="82" name="대기뢰 포탑 방어 재구축" description="포탑 모드인 '모든 적 공격' 및 '미사일 우선 사격'이 이제 적대적 기뢰도 공격 대상에 포함합니다." author="Scuffle Kerfuffle" />
+	<text language="86" name="反水雷炮塔防御重制" description="炮塔模式“攻击所有敌人”和“优先射击导弹”现在会将敌方水雷纳入攻击目标。" author="Scuffle Kerfuffle" />
+	<text language="88" name="反水雷砲塔防禦重製" description="砲塔模式「攻擊所有敵人」與「優先射擊飛彈」現在會將敵方水雷納入攻擊目標。" author="Scuffle Kerfuffle" />
 </content>

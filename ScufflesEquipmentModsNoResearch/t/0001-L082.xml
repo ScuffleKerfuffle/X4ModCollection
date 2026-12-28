@@ -1,23 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<language id="44">
+<language id="82">
   <page id="8675309" voice="no">
-    <t id="1">Scuffle's Surface Element Mod</t>
-    <t id="2">Scuffle's Mining Mod</t>
-    <t id="3">Scuffle's Damage Mod</t>
-    <t id="4">Scuffle's Engine Mod</t>
-    <t id="5">Scuffle's Ship Mod</t>
-    <t id="6">Scuffle's Shield Mod</t>
-    <t id="7">Scuffle's OP Equipment Mods</t>
-    <t id="8">Automatically applies modifications when player ships were built.</t>
-    <t id="9">%s %s ships</t>
-    <t id="10">Auto-apply Mods on Build</t>
-    <t id="11">Check to enable auto-Auto-apply Mods on Build to ships.</t>
-    <t id="12">Modifications to apply</t>
-    <t id="13">Applies the selected modifications.</t>
-    <t id="14">--- Do not install modification ---</t>
-    <t id="15">Builder ships</t>
-    <t id="16">Combat &amp; Aux. %s ships</t>
-    <t id="17">Miner &amp; Scrapper %s ships</t>
-    <t id="18">Trader %s ships</t>
+    <t id="1">Scuffle 的旧表面部件模组</t>
+    <t id="2">Scuffle 的旧采矿模组</t>
+    <t id="3">Scuffle 的旧伤害模组</t>
+    <t id="4">Scuffle 的旧引擎模组</t>
+    <t id="5">Scuffle 的旧舰船模组</t>
+    <t id="6">Scuffle 的旧护盾模组</t>
+    <t id="7">Scuffle 的 OP 装备模组</t>
+    <t id="8">在玩家舰船建造完成时自动应用改装。</t>
+    <t id="9">%s %s 舰船</t>
+    <t id="10">建造时自动应用模组</t>
+    <t id="11">勾选以启用舰船建造时自动应用模组。</t>
+    <t id="12">要应用的改装</t>
+    <t id="13">应用所选改装。</t>
+    <t id="14">--- 不安装改装 ---</t>
+    <t id="15">建造舰船</t>
+    <t id="16">战斗与辅助舰船 %s</t>
+    <t id="17">采矿与回收舰船 %s</t>
+    <t id="18">贸易舰船 %s</t>
+    <t id="19">Scuffle 的光束武器模组</t>
+    <t id="20">Scuffle 的投射武器模组</t>
+    <t id="21">Scuffle 的光束子系统禁用模组</t>
+    <t id="22">Scuffle 的投射子系统禁用模组</t>
+    <t id="23">Scuffle 的采矿激光模组</t>
+    <t id="24">Scuffle 的高速引擎模组</t>
+    <t id="25">Scuffle 的先锋主力舰船体模组</t>
+    <t id="26">Scuffle 的走私者隐身船体模组</t>
+    <t id="27">Scuffle 的 S/M 战斗船体模组</t>
+    <t id="28">Scuffle 的 S/M 隐身轰炸机船体模组</t>
+    <t id="29">Scuffle 的快速充能护盾模组</t>
   </page>
 </language>

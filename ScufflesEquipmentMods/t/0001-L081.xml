@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="81">
   <page id="8675309" voice="no">
-    <t id="1">Scuffle의 표면 요소 모드</t>
-    <t id="2">Scuffle의 채굴 모드</t>
-    <t id="3">Scuffle의 피해 모드</t>
-    <t id="4">Scuffle의 엔진 모드</t>
-    <t id="5">Scuffle의 함선 모드</t>
-    <t id="6">Scuffle의 실드 모드</t>
+    <t id="1">Scuffle의 구형 표면 요소 모드</t>
+    <t id="2">Scuffle의 구형 채굴 모드</t>
+    <t id="3">Scuffle의 구형 피해 모드</t>
+    <t id="4">Scuffle의 구형 엔진 모드</t>
+    <t id="5">Scuffle의 구형 함선 모드</t>
+    <t id="6">Scuffle의 구형 실드 모드</t>
     <t id="7">Scuffle의 OP 장비 모드</t>
     <t id="8">플레이어 함선이 건조될 때 수정 사항을 자동으로 적용합니다.</t>
     <t id="9">%s %s 함선</t>

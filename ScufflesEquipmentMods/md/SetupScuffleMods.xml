@@ -9,45 +9,33 @@
 				</check_any>
 			</conditions>
 			<actions>
-				<signal_cue_instantly cue="ScufflesOpMods_CreateGlobalValues" />
-				<signal_cue_instantly cue="ScufflesOpMods_AddResearch_If_Conditions_Met" />
-			</actions>
-		</cue>
-
-		<cue name="ScufflesOpMods_CompletionHook" instantiate="true">
-			<conditions>
-				<event_player_production_finished research="true" />
-			</conditions>
-			<actions>
-				<signal_cue_instantly cue="ScufflesOpMods_AddResearch_If_Conditions_Met" />
-			</actions>
-		</cue>
-
-		<cue name="ScufflesOpMods_CreateGlobalValues" instantiate="true" version="3">
-			<conditions>
-				<event_cue_signalled />
-			</conditions>
-			<actions>
 				<set_value name="global.$scufflesopmods" exact="table[]" />
 
-				<!-- Separate lists so active Scuffle mods always sort above vanilla/DLC mods -->
+				<!-- 1. Fetch all active Scuffle mods automatically via custom tags -->
+				<get_ware_definition result="$bpHull" tags="[tag.equipmentmod, tag.scuffle_ship]" />
+				<get_ware_definition result="$bpShield" tags="[tag.equipmentmod, tag.scuffle_shield]" />
+				<get_ware_definition result="$bpEngine" tags="[tag.equipmentmod, tag.scuffle_engine]" />
+				<get_ware_definition result="$bpWeapon" tags="[tag.equipmentmod, tag.scuffle_weapon]" />
+
 				<set_value name="$scuffleHull" exact="[]" />
 				<set_value name="$scuffleShield" exact="[]" />
 				<set_value name="$scuffleEngine" exact="[]" />
 				<set_value name="$scuffleWeapon" exact="[]" />
 
-				<set_value name="$vanillaHull" exact="[]" />
-				<set_value name="$vanillaShield" exact="[]" />
-				<set_value name="$vanillaEngine" exact="[]" />
-				<set_value name="$vanillaWeapon" exact="[]" />
+				<do_all exact="$bpHull.count" counter="$i">
+					<append_to_list name="$scuffleHull" exact="table[$text=$bpHull.{$i}.name, $ware=$bpHull.{$i}]" />
+				</do_all>
+				<do_all exact="$bpShield.count" counter="$i">
+					<append_to_list name="$scuffleShield" exact="table[$text=$bpShield.{$i}.name, $ware=$bpShield.{$i}]" />
+				</do_all>
+				<do_all exact="$bpEngine.count" counter="$i">
+					<append_to_list name="$scuffleEngine" exact="table[$text=$bpEngine.{$i}.name, $ware=$bpEngine.{$i}]" />
+				</do_all>
+				<do_all exact="$bpWeapon.count" counter="$i">
+					<append_to_list name="$scuffleWeapon" exact="table[$text=$bpWeapon.{$i}.name, $ware=$bpWeapon.{$i}]" />
+				</do_all>
 
-				<!-- Dynamic blueprint lists for research unlocking -->
-				<set_value name="$bpHull" exact="[]" />
-				<set_value name="$bpShield" exact="[]" />
-				<set_value name="$bpEngine" exact="[]" />
-				<set_value name="$bpWeapon" exact="[]" />
-
-				<!-- Deprecated 2021 ware IDs to exclude from UI/unlocks while keeping saves intact -->
+				<!-- 2. Dynamically append all vanilla/DLC equipment mods using native ware booleans -->
 				<set_value name="$deprecatedWares" exact="[
           ware.mod_ship_scufflekerfuffle,
           ware.mod_shield_scufflekerfuffle,
@@ -61,57 +49,21 @@
 				<do_all exact="$allEquipMods.count" counter="$i">
 					<set_value name="$w" exact="$allEquipMods.{$i}" />
 
-					<do_if value="not $deprecatedWares.indexof.{$w}">
-						<!-- Hull / Ship Mods -->
-						<do_if value="$w.id.starts.{'mod_ship_scufflekerfuffle'}">
+					<!-- $w.isequipmentmod automatically filters out paint mods and clothing mods -->
+					<do_if value="$w.isequipmentmod and not $deprecatedWares.indexof.{$w} and not $bpHull.indexof.{$w} and not $bpShield.indexof.{$w} and not $bpEngine.indexof.{$w} and not $bpWeapon.indexof.{$w}">
+						<do_if value="$w.isshipmod">
 							<append_to_list name="$scuffleHull" exact="table[$text=$w.name, $ware=$w]" />
-							<append_to_list name="$bpHull" exact="$w" />
 						</do_if>
-						<do_elseif value="$w.id.starts.{'mod_ship_'}">
-							<append_to_list name="$vanillaHull" exact="table[$text=$w.name, $ware=$w]" />
-						</do_elseif>
-
-						<!-- Shield Mods -->
-						<do_elseif value="$w.id.starts.{'mod_shield_scufflekerfuffle'}">
+						<do_elseif value="$w.isshieldmod">
 							<append_to_list name="$scuffleShield" exact="table[$text=$w.name, $ware=$w]" />
-							<append_to_list name="$bpShield" exact="$w" />
 						</do_elseif>
-						<do_elseif value="$w.id.starts.{'mod_shield_'}">
-							<append_to_list name="$vanillaShield" exact="table[$text=$w.name, $ware=$w]" />
-						</do_elseif>
-
-						<!-- Engine Mods -->
-						<do_elseif value="$w.id.starts.{'mod_engine_scufflekerfuffle'}">
+						<do_elseif value="$w.isenginemod">
 							<append_to_list name="$scuffleEngine" exact="table[$text=$w.name, $ware=$w]" />
-							<append_to_list name="$bpEngine" exact="$w" />
 						</do_elseif>
-						<do_elseif value="$w.id.starts.{'mod_engine_'}">
-							<append_to_list name="$vanillaEngine" exact="table[$text=$w.name, $ware=$w]" />
-						</do_elseif>
-
-						<!-- Weapon Mods -->
-						<do_elseif value="$w.id.starts.{'mod_weapon_scufflekerfuffle'}">
+						<do_elseif value="$w.isweaponmod">
 							<append_to_list name="$scuffleWeapon" exact="table[$text=$w.name, $ware=$w]" />
-							<append_to_list name="$bpWeapon" exact="$w" />
-						</do_elseif>
-						<do_elseif value="$w.id.starts.{'mod_weapon_'}">
-							<append_to_list name="$vanillaWeapon" exact="table[$text=$w.name, $ware=$w]" />
 						</do_elseif>
 					</do_if>
-				</do_all>
-
-				<!-- Append vanilla/DLC lists after your Scuffle lists -->
-				<do_all exact="$vanillaHull.count" counter="$j">
-					<append_to_list name="$scuffleHull" exact="$vanillaHull.{$j}" />
-				</do_all>
-				<do_all exact="$vanillaShield.count" counter="$j">
-					<append_to_list name="$scuffleShield" exact="$vanillaShield.{$j}" />
-				</do_all>
-				<do_all exact="$vanillaEngine.count" counter="$j">
-					<append_to_list name="$scuffleEngine" exact="$vanillaEngine.{$j}" />
-				</do_all>
-				<do_all exact="$vanillaWeapon.count" counter="$j">
-					<append_to_list name="$scuffleWeapon" exact="$vanillaWeapon.{$j}" />
 				</do_all>
 
 				<set_value name="global.$scufflesopmods.$blueprints"
@@ -181,24 +133,37 @@
                 ]
               ]" />
 				</do_if>
+
+				<do_if value="ware.research_mod_weapon_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$weapon.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$weapon" />
+				</do_if>
+				<do_if value="ware.research_mod_engine_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$engine.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$engine" />
+				</do_if>
+				<do_if value="ware.research_mod_ship_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$hull.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$hull" />
+				</do_if>
+				<do_if value="ware.research_mod_shield_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$shield.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$shield" />
+				</do_if>
 			</actions>
 		</cue>
 
-		<cue name="ScufflesOpMods_AddResearch_If_Conditions_Met" instantiate="true">
+		<cue name="ScufflesOpMods_CompletionHook" instantiate="true">
 			<conditions>
-				<event_cue_signalled />
+				<event_player_production_finished research="true" />
 			</conditions>
 			<actions>
-				<do_if value="ware.research_mod_weapon_mk3.research.unlocked and global.$scufflesopmods.$blueprints.$weapon.count">
+				<do_if value="ware.research_mod_weapon_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$weapon.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$weapon" />
 				</do_if>
-				<do_if value="ware.research_mod_engine_mk3.research.unlocked and global.$scufflesopmods.$blueprints.$engine.count">
+				<do_if value="ware.research_mod_engine_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$engine.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$engine" />
 				</do_if>
-				<do_if value="ware.research_mod_ship_mk3.research.unlocked and global.$scufflesopmods.$blueprints.$hull.count">
+				<do_if value="ware.research_mod_ship_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$hull.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$hull" />
 				</do_if>
-				<do_if value="ware.research_mod_shield_mk3.research.unlocked and global.$scufflesopmods.$blueprints.$shield.count">
+				<do_if value="ware.research_mod_shield_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$shield.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$shield" />
 				</do_if>
 			</actions>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="86">
   <page id="8675309" voice="no">
-    <t id="1">Scuffleの表面要素改造</t>
-    <t id="2">Scuffleの採掘改造</t>
-    <t id="3">Scuffleのダメージ改造</t>
-    <t id="4">Scuffleのエンジン改造</t>
-    <t id="5">Scuffleの艦船改造</t>
-    <t id="6">Scuffleのシールド改造</t>
+    <t id="1">Scuffleの旧表面要素改造</t>
+    <t id="2">Scuffleの旧採掘改造</t>
+    <t id="3">Scuffleの旧ダメージ改造</t>
+    <t id="4">Scuffleの旧エンジン改造</t>
+    <t id="5">Scuffleの旧艦船改造</t>
+    <t id="6">Scuffleの旧シールド改造</t>
     <t id="7">ScuffleのOP装備改造</t>
     <t id="8">プレイヤー艦船の建造時に改造を自動適用します。</t>
     <t id="9">%s %s 艦船</t>

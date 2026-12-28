@@ -1,23 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<language id="44">
+<language id="39">
   <page id="8675309" voice="no">
-    <t id="1">Scuffle's Surface Element Mod</t>
-    <t id="2">Scuffle's Mining Mod</t>
-    <t id="3">Scuffle's Damage Mod</t>
-    <t id="4">Scuffle's Engine Mod</t>
-    <t id="5">Scuffle's Ship Mod</t>
-    <t id="6">Scuffle's Shield Mod</t>
-    <t id="7">Scuffle's OP Equipment Mods</t>
-    <t id="8">Automatically applies modifications when player ships were built.</t>
-    <t id="9">%s %s ships</t>
-    <t id="10">Auto-apply Mods on Build</t>
-    <t id="11">Check to enable auto-Auto-apply Mods on Build to ships.</t>
-    <t id="12">Modifications to apply</t>
-    <t id="13">Applies the selected modifications.</t>
-    <t id="14">--- Do not install modification ---</t>
-    <t id="15">Builder ships</t>
-    <t id="16">Combat &amp; Aux. %s ships</t>
-    <t id="17">Miner &amp; Scrapper %s ships</t>
-    <t id="18">Trader %s ships</t>
+    <t id="1">Vecchio mod elementi di superficie di Scuffle</t>
+    <t id="2">Vecchio mod da estrazione di Scuffle</t>
+    <t id="3">Vecchio mod danno di Scuffle</t>
+    <t id="4">Vecchio mod motore di Scuffle</t>
+    <t id="5">Vecchio mod nave di Scuffle</t>
+    <t id="6">Vecchio mod scudo di Scuffle</t>
+    <t id="7">Mod equipaggiamento OP di Scuffle</t>
+    <t id="8">Applica automaticamente le modifiche quando vengono costruite navi del giocatore.</t>
+    <t id="9">%s %s navi</t>
+    <t id="10">Applicazione automatica mod alla costruzione</t>
+    <t id="11">Seleziona per abilitare l'applicazione automatica dei mod alla costruzione delle navi.</t>
+    <t id="12">Modifiche da applicare</t>
+    <t id="13">Applica le modifiche selezionate.</t>
+    <t id="14">--- Non installare modifica ---</t>
+    <t id="15">Navi costruttori</t>
+    <t id="16">Navi da combattimento e ausiliarie %s</t>
+    <t id="17">Navi minerarie e riciclatrici %s</t>
+    <t id="18">Navi mercantili %s</t>
+    <t id="19">Mod arma a raggio di Scuffle</t>
+    <t id="20">Mod arma a proiettili di Scuffle</t>
+    <t id="21">Mod disattivazione sottosistemi a raggio di Scuffle</t>
+    <t id="22">Mod disattivazione sottosistemi a proiettili di Scuffle</t>
+    <t id="23">Mod laser da estrazione di Scuffle</t>
+    <t id="24">Mod motore ad alta velocità di Scuffle</t>
+    <t id="25">Mod scafo capitale Vanguard di Scuffle</t>
+    <t id="26">Mod scafo stealth da contrabbandiere di Scuffle</t>
+    <t id="27">Mod scafo da combattimento S/M di Scuffle</t>
+    <t id="28">Mod scafo bombardiere stealth S/M di Scuffle</t>
+    <t id="29">Mod scudo a ricarica rapida di Scuffle</t>
   </page>
 </language>

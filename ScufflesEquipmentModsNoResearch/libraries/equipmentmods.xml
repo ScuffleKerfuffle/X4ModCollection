@@ -1,86 +1,240 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <diff xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <add sel="/equipmentmods/weapon">
-    <!-- This is based on the Egosoft surfaceelement mod. Unsure what all applies here. Top 3 bonus are in their mod. Rest are maybies based on other weapons. -->
-    <surfaceelement ware="mod_weapon_scufflekerfuffle_surfaceelement" quality="1" min="1.75" max="1.75">
-      <bonus chance="1.0" max="9">
-        <cooling min="2.0" max="2.0"/>
-        <rotationspeed min="3.0" max="3.0"/>
-        <lifetime min="2.0" max="2.0"/>
-        <sticktime min="2.0" max="2.0"/>
-        <reload min="2.0" max="2.0"/>
-        <damage min="1.5" max="1.5"/>
-        <chargetime min="0.25" max="0.25"/>
-        <beamlength min="1.5" max="1.5"/>
-        <speed min="1.5" max="1.5"/>
-      </bonus>
-    </surfaceelement>
+	<!--================ ORIGINAL MODS ================-->
+	<!--WEAPONS-->
+	<add sel="/equipmentmods/weapon">
+		<!-- This is based on the Egosoft surfaceelement mod. Unsure what all applies here. Top 3 bonus are in their mod. Rest are maybies based on other weapons. -->
+		<surfaceelement ware="mod_weapon_scufflekerfuffle_surfaceelement" quality="3" min="1.75" max="1.75">
+			<bonus chance="1.0" max="9">
+				<cooling min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+				<lifetime min="2.0" max="2.0"/>
+				<sticktime min="2.0" max="2.0"/>
+				<reload min="2.0" max="2.0"/>
+				<damage min="1.5" max="1.5"/>
+				<chargetime min="0.25" max="0.25"/>
+				<beamlength min="1.5" max="1.5"/>
+				<speed min="1.5" max="1.5"/>
+			</bonus>
+		</surfaceelement>
 
-    <!-- This is based on the hyper miner mod from Egosoft. Unsure what all applies here. Theirs has damage, cooling, reload, and rotationspeed. -->
-    <mining ware="mod_weapon_scufflekerfuffle_mining" quality="1" min="10" max="10"> <!--min/max here dictates mining bonus. -->
-      <bonus chance="1.0" max="9">
-        <cooling min="2.0" max="2.0"/>
-        <rotationspeed min="3.0" max="3.0"/>
-        <lifetime min="2.0" max="2.0"/>
-        <sticktime min="2.0" max="2.0"/>
-        <reload min="2.0" max="2.0"/>
-        <damage min="1.5" max="1.5"/>
-        <chargetime min="0.25" max="0.25"/>
-        <beamlength min="1.5" max="1.5"/>
-        <speed min="1.5" max="1.5"/>
-      </bonus>
-    </mining>
+		<!-- This is based on the hyper miner mod from Egosoft. Unsure what all applies here. Theirs has damage, cooling, reload, and rotationspeed. -->
+		<mining ware="mod_weapon_scufflekerfuffle_mining" quality="3" min="10" max="10">
+			<!--min/max here dictates mining bonus. -->
+			<bonus chance="1.0" max="9">
+				<cooling min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+				<lifetime min="2.0" max="2.0"/>
+				<sticktime min="2.0" max="2.0"/>
+				<reload min="2.0" max="2.0"/>
+				<damage min="1.5" max="1.5"/>
+				<chargetime min="0.25" max="0.25"/>
+				<beamlength min="1.5" max="1.5"/>
+				<speed min="1.5" max="1.5"/>
+			</bonus>
+		</mining>
 
-    <!-- This is based on a mark 3 damage mod from Egosoft. They only combine a few properties, but hopefully that's just their internal rules and not hardcoded into the game. -->
-    <damage ware="mod_weapon_scufflekerfuffle_damage" quality="1" min="2" max="2">
-      <bonus chance="1.0" max="8">
-        <cooling min="2.0" max="2.0"/>
-        <rotationspeed min="3.0" max="3.0"/>
-        <lifetime min="2.0" max="2.0"/>
-        <sticktime min="2.0" max="2.0"/>
-        <reload min="2.0" max="2.0"/>
-        <chargetime min="0.25" max="0.25"/>
-        <beamlength min="1.5" max="1.5"/>
-        <speed min="1.5" max="1.5"/>
-      </bonus>
-    </damage>
-  </add>
+		<!-- This is based on a mark 3 damage mod from Egosoft. They only combine a few properties, but hopefully that's just their internal rules and not hardcoded into the game. -->
+		<damage ware="mod_weapon_scufflekerfuffle_damage" quality="3" min="2" max="2">
+			<bonus chance="1.0" max="8">
+				<cooling min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+				<lifetime min="2.0" max="2.0"/>
+				<sticktime min="2.0" max="2.0"/>
+				<reload min="2.0" max="2.0"/>
+				<chargetime min="0.25" max="0.25"/>
+				<beamlength min="1.5" max="1.5"/>
+				<speed min="1.5" max="1.5"/>
+			</bonus>
+		</damage>
+	</add>
 
-  <add sel="/equipmentmods/engine">
-    <travelthrust ware="mod_engine_scufflekerfuffle" quality="1" min="3" max="3">
-      <bonus chance="1.0" max="8">
-        <forwardthrust min="1.5" max="1.5"/>
-        <travelstartthrust min="2.0" max="2.0"/>
-        <travelattacktime min="0.1" max="0.1"/>
-        <travelchargetime min="0.01" max="0.01"/>
-        <travelreleasetime min="2.0" max="2.0"/>
-        <rotationthrust min="1.5" max="1.5"/>
-        <strafethrust min="1.5" max="1.5"/>
-        <boostthrust min="3" max="3"/>
-      </bonus>
-    </travelthrust>
-  </add>
+	<!--ENGINE-->
+	<add sel="/equipmentmods/engine">
+		<travelthrust ware="mod_engine_scufflekerfuffle" quality="3" min="3" max="3">
+			<bonus chance="1.0" max="8">
+				<forwardthrust min="1.5" max="1.5"/>
+				<travelstartthrust min="2.0" max="2.0"/>
+				<travelattacktime min="0.1" max="0.1"/>
+				<travelchargetime min="0.01" max="0.01"/>
+				<travelreleasetime min="2.0" max="2.0"/>
+				<rotationthrust min="1.5" max="1.5"/>
+				<strafethrust min="1.5" max="1.5"/>
+				<boostthrust min="3" max="3"/>
+			</bonus>
+		</travelthrust>
+	</add>
 
-  <add sel="/equipmentmods/ship">
-    <mass ware="mod_ship_scufflekerfuffle" quality="1" min="0.1" max="0.1">
-      <bonus chance="1.0" max="6">
-        <maxhull min="1.5" max="1.5" weight="1"/>
-        <radarrange min="1.5" max="1.5" weight="1"/>
-        <countermeasurecapacity min="20" max="20" weight="1"/>
-        <deployablecapacity min="30" max="30" weight="1"/>
-        <missilecapacity min="30" max="30" weight="1"/>
-        <unitcapacity min="20" max="20" weight="1"/>
-      </bonus>
-    </mass>
-  </add>
+	<!--SHIP-->
+	<add sel="/equipmentmods/ship">
+		<mass ware="mod_ship_scufflekerfuffle" quality="3" min="0.1" max="0.1">
+			<bonus chance="1.0" max="6">
+				<maxhull min="1.5" max="1.5" weight="1"/>
+				<radarrange min="1.5" max="1.5" weight="1"/>
+				<countermeasurecapacity min="20" max="20" weight="1"/>
+				<deployablecapacity min="30" max="30" weight="1"/>
+				<missilecapacity min="30" max="30" weight="1"/>
+				<unitcapacity min="20" max="20" weight="1"/>
+			</bonus>
+		</mass>
+	</add>
 
-  <add sel="/equipmentmods/shield">
-    <capacity ware="mod_shield_scufflekerfuffle" quality="1" min="3.0" max="3.0">
-      <bonus chance="1.0" max="2">
-        <rechargerate min="4.0" max="4.0"/>
-        <rechargedelay min="0.1" max="0.1"/>
-      </bonus>
-    </capacity>
-  </add>
+	<!--SHIELD-->
+	<add sel="/equipmentmods/shield">
+		<capacity ware="mod_shield_scufflekerfuffle" quality="3" min="3.0" max="3.0">
+			<bonus chance="1.0" max="2">
+				<rechargerate min="4.0" max="4.0"/>
+				<rechargedelay min="0.1" max="0.1"/>
+			</bonus>
+		</capacity>
+	</add>
+
+	<!--================ NEW SPECIALTY MODS ================-->
+
+	<!--WEAPONS-->
+	<add sel="/equipmentmods/weapon">
+		<!--This is a beam-focused mod. Not really meant to be used with projectile-based weapons.-->
+		<!--The math for future me, so I don't forget: 2.0 (damage) * 2.0 (reload) = 4x DPS-->
+		<damage ware="mod_weapon_scufflekerfuffle_beam" quality="3" min="2" max="2">
+			<bonus chance="1.0" max="5">
+				<beamlength min="1.5" max="1.5"/>
+				<chargetime min="0.25" max="0.25"/>
+				<cooling min="2.0" max="2.0"/>
+				<reload min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+			</bonus>
+		</damage>
+
+		<!--This is a projectile-focused mod. Not really meant to be used with beam-based weapons.-->
+		<damage ware="mod_weapon_scufflekerfuffle_projectile" quality="3" min="2" max="2">
+			<bonus chance="1.0" max="5">
+				<chargetime min="0.25" max="0.25"/>
+				<cooling min="2.0" max="2.0"/>
+				<reload min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+				<speed min="1.5" max="1.5"/>
+			</bonus>
+		</damage>
+
+		<!-- Beam-focused subsystem disabler -->
+		<!--The math here is interesting: Hull & Main shields: 0.001 * 2 (reload) = 0.2% normal DPS. Basically nothing.
+		Math to make it equivalent to a normal weapon: 0.001 (base damage) * 2000 (surface element) * 2 (reload) = 4x DPS. -->
+		<surfaceelement ware="mod_weapon_scufflekerfuffle_disabler_beam" quality="3" min="2000" max="2000">
+			<bonus chance="1.0" max="6">
+				<beamlength min="1.5" max="1.5"/>
+				<chargetime min="0.25" max="0.25"/>
+				<cooling min="2.0" max="2.0"/>
+				<damage min="0.001" max="0.001"/>
+				<reload min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+			</bonus>
+		</surfaceelement>
+
+		<!-- Projectile-focused subsystem disabler -->
+		<surfaceelement ware="mod_weapon_scufflekerfuffle_disabler_projectile" quality="3" min="2000" max="2000">
+			<bonus chance="1.0" max="6">
+				<chargetime min="0.25" max="0.25"/>
+				<cooling min="2.0" max="2.0"/>
+				<damage min="0.001" max="0.001"/>
+				<reload min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+				<speed min="1.5" max="1.5"/>
+			</bonus>
+		</surfaceelement>
+
+		<!--Specialty Mining Mod 10X damage to asteroids, up to the hard cap set by resource density, captain/crew skill, and cargo drone collection rate.-->
+		<mining ware="mod_weapon_scufflekerfuffle_mining_beam" quality="3" min="10.0" max="10.0">
+			<bonus chance="1.0" max="4">
+				<beamlength min="1.5" max="1.5"/>
+				<cooling min="2.0" max="2.0"/>
+				<reload min="2.0" max="2.0"/>
+				<rotationspeed min="3.0" max="3.0"/>
+			</bonus>
+		</mining>
+	</add>
+
+	<!--ENGINE: Engines aren't really interesting in the variety here, so for now I have one to rule them all.
+	I might split them up later into something like travel-based vs. combat-based, but this is fine for now.-->
+	<add sel="/equipmentmods/engine">
+		<!-- This new engine mod is tuned down to allow AI to use it effectively. Further, it is meant to be paired with the new ship chassis mods.
+		Without them, the top speed ends up being pretty low, but combined with the chassi mods, the total mutliplier is about 2.5, which is the sweet
+		spot for AI to handle braking in time, while still being incredibly fast. Oh, and the turn and strafe thrust changes will make ships SNAPPY.-->
+		<travelthrust ware="mod_engine_scufflekerfuffle_v2" quality="3" min="1.5" max="1.5">
+			<bonus chance="1.0" max="10">
+				<forwardthrust min="1.5" max="1.5"/>
+				<travelstartthrust min="1.5" max="1.5"/>
+				<travelattacktime min="0.4" max="0.4"/>
+				<travelchargetime min="0.1" max="0.1"/>
+				<rotationthrust min="2.0" max="2.0"/>
+				<strafethrust min="1.5" max="1.5"/>
+				<strafeacc min="2.0" max="2.0"/>
+				<boostthrust min="2.0" max="2.0"/>
+				<boostacc min="2.0" max="2.0"/>
+				<boostduration min="2.0" max="2.0"/>
+			</bonus>
+		</travelthrust>
+	</add>
+
+	<!--SHIPS I have a few roles set up here. Direct combat ships, smugglers, and stealth bombers. They are each missing -something-, and that's intentional.-->
+	<add sel="/equipmentmods/ship">
+		<!--SHIP: L/XL Vanguard (general/combat/fleet refit — pairs with the engine for 2.5x travel speed)-->
+		<drag ware="mod_ship_scufflekerfuffle_vanguard" quality="3" min="0.6" max="0.6">
+			<bonus chance="1.0" max="7">
+				<maxhull min="1.5" max="1.5"/>
+				<radarrange min="1.5" max="1.5"/>
+				<regiondamage min="0.0" max="0.0"/>
+				<countermeasurecapacity min="20" max="20"/>
+				<deployablecapacity min="30" max="30"/>
+				<missilecapacity min="30" max="30"/>
+				<unitcapacity min="20" max="20"/>
+			</bonus>
+		</drag>
+
+		<!--SHIP: S/M/L/XL Smuggler (stealth/blockade runner refit — 100% contraband concealment & low radar signature, reduced combat utility)-->
+		<drag ware="mod_ship_scufflekerfuffle_smuggler" quality="3" min="0.6" max="0.6">
+			<bonus chance="1.0" max="6">
+				<hidecargochance min="1.0" max="1.0"/>
+				<radarcloak min="-0.9" max="-0.9"/>
+				<maxhull min="1.5" max="1.5"/>
+				<radarrange min="1.5" max="1.5"/>
+				<regiondamage min="0.0" max="0.0"/>
+				<countermeasurecapacity min="20" max="20"/>
+			</bonus>
+		</drag>
+
+		<!--SHIP: S/M Combat (fighter/corvette refit — full combat & missile utility, no dead drone slot)-->
+		<drag ware="mod_ship_scufflekerfuffle_combat_sm" quality="3" min="0.6" max="0.6">
+			<bonus chance="1.0" max="6">
+				<maxhull min="1.5" max="1.5"/>
+				<radarrange min="1.5" max="1.5"/>
+				<regiondamage min="0.0" max="0.0"/>
+				<countermeasurecapacity min="20" max="20"/>
+				<deployablecapacity min="30" max="30"/>
+			</bonus>
+		</drag>
+
+		<!--SHIP: S/M Stealth Bomber (low radar signature + expanded torpedo/missile magazine)-->
+		<drag ware="mod_ship_scufflekerfuffle_bomber_sm" quality="3" min="0.6" max="0.6">
+			<bonus chance="1.0" max="6">
+				<radarcloak min="-0.9" max="-0.9"/>
+				<maxhull min="1.25" max="1.25"/>
+				<radarrange min="1.5" max="1.5"/>
+				<regiondamage min="0.0" max="0.0"/>
+				<countermeasurecapacity min="20" max="20"/>
+				<missilecapacity min="30" max="30"/>
+			</bonus>
+		</drag>
+	</add>
+
+	<!--SHields are still boring, so there's only one variant here.-->
+	<add sel="/equipmentmods/shield">
+		<!--SHIELD: Fast-Cycling AI Interceptor Shield (keeps 3.0x capacity, refills between slashing passes)-->
+		<capacity ware="mod_shield_scufflekerfuffle_v2" quality="3" min="3.0" max="3.0">
+			<bonus chance="1.0" max="2">
+				<rechargerate min="10.0" max="10.0"/>
+				<rechargedelay min="0.01" max="0.01"/>
+			</bonus>
+		</capacity>
+	</add>
 </diff>

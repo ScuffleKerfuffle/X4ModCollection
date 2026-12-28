@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="39">
   <page id="8675309" voice="no">
-    <t id="1">Mod elementi di superficie di Scuffle</t>
-    <t id="2">Mod da estrazione di Scuffle</t>
-    <t id="3">Mod danno di Scuffle</t>
-    <t id="4">Mod motore di Scuffle</t>
-    <t id="5">Mod nave di Scuffle</t>
-    <t id="6">Mod scudo di Scuffle</t>
+    <t id="1">Vecchio mod elementi di superficie di Scuffle</t>
+    <t id="2">Vecchio mod da estrazione di Scuffle</t>
+    <t id="3">Vecchio mod danno di Scuffle</t>
+    <t id="4">Vecchio mod motore di Scuffle</t>
+    <t id="5">Vecchio mod nave di Scuffle</t>
+    <t id="6">Vecchio mod scudo di Scuffle</t>
     <t id="7">Mod equipaggiamento OP di Scuffle</t>
     <t id="8">Applica automaticamente le modifiche quando vengono costruite navi del giocatore.</t>
     <t id="9">%s %s navi</t>

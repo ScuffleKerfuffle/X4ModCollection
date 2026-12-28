@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="82">
   <page id="8675309" voice="no">
-    <t id="1">Scuffle 的表面部件模组</t>
-    <t id="2">Scuffle 的采矿模组</t>
-    <t id="3">Scuffle 的伤害模组</t>
-    <t id="4">Scuffle 的引擎模组</t>
-    <t id="5">Scuffle 的舰船模组</t>
-    <t id="6">Scuffle 的护盾模组</t>
+    <t id="1">Scuffle 的旧表面部件模组</t>
+    <t id="2">Scuffle 的旧采矿模组</t>
+    <t id="3">Scuffle 的旧伤害模组</t>
+    <t id="4">Scuffle 的旧引擎模组</t>
+    <t id="5">Scuffle 的旧舰船模组</t>
+    <t id="6">Scuffle 的旧护盾模组</t>
     <t id="7">Scuffle 的 OP 装备模组</t>
     <t id="8">在玩家舰船建造完成时自动应用改装。</t>
     <t id="9">%s %s 舰船</t>

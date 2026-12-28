@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="49">
   <page id="8675309" voice="no">
-    <t id="1">Scuffles Mod für alte Oberflächenelemente</t>
+    <t id="1">Scuffles alter Oberflächenelemente-Mod</t>
     <t id="2">Scuffles alter Bergbau-Mod</t>
     <t id="3">Scuffles alter Schadens-Mod</t>
     <t id="4">Scuffles alter Antriebs-Mod</t>
     <t id="5">Scuffles alter Schiffs-Mod</t>
-    <t id="6">Scuffles Schild-Mod</t>
+    <t id="6">Scuffles alter Schild-Mod</t>
     <t id="7">Scuffles OP-Ausrüstungsmods</t>
     <t id="8">Wendet Modifikationen automatisch an, wenn Spielerschiffe gebaut werden.</t>
     <t id="9">%s %s Schiffe</t>

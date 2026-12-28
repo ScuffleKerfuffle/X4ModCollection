@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="34">
   <page id="8675309" voice="no">
-    <t id="1">Mod de elementos de superficie de Scuffle</t>
-    <t id="2">Mod de minería de Scuffle</t>
-    <t id="3">Mod de daño de Scuffle</t>
-    <t id="4">Mod de motor de Scuffle</t>
-    <t id="5">Mod de nave de Scuffle</t>
-    <t id="6">Mod de escudo de Scuffle</t>
+    <t id="1">Mod antiguo de elementos de superficie de Scuffle</t>
+    <t id="2">Mod antiguo de minería de Scuffle</t>
+    <t id="3">Mod antiguo de daño de Scuffle</t>
+    <t id="4">Mod antiguo de motor de Scuffle</t>
+    <t id="5">Mod antiguo de nave de Scuffle</t>
+    <t id="6">Mod antiguo de escudo de Scuffle</t>
     <t id="7">Mods OP de equipamiento de Scuffle</t>
     <t id="8">Aplica automáticamente las modificaciones cuando se construyen naves del jugador.</t>
     <t id="9">%s %s naves</t>

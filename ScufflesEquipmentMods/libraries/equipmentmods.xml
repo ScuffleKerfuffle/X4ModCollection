@@ -144,7 +144,7 @@
 		</surfaceelement>
 
 		<!--Specialty Mining Mod 10X damage to asteroids, up to the hard cap set by resource density, captain/crew skill, and cargo drone collection rate.-->
-		<mining ware="mod_weapon_scufflekerfuffle_mining" quality="3" min="10.0" max="10.0">
+		<mining ware="mod_weapon_scufflekerfuffle_mining_beam" quality="3" min="10.0" max="10.0">
 			<bonus chance="1.0" max="4">
 				<beamlength min="1.5" max="1.5"/>
 				<cooling min="2.0" max="2.0"/>
@@ -160,7 +160,7 @@
 		<!-- This new engine mod is tuned down to allow AI to use it effectively. Further, it is meant to be paired with the new ship chassis mods.
 		Without them, the top speed ends up being pretty low, but combined with the chassi mods, the total mutliplier is about 2.5, which is the sweet
 		spot for AI to handle braking in time, while still being incredibly fast. Oh, and the turn and strafe thrust changes will make ships SNAPPY.-->
-		<travelthrust ware="mod_engine_scufflekerfuffle" quality="3" min="1.5" max="1.5">
+		<travelthrust ware="mod_engine_scufflekerfuffle_v2" quality="3" min="1.5" max="1.5">
 			<bonus chance="1.0" max="10">
 				<forwardthrust min="1.5" max="1.5"/>
 				<travelstartthrust min="1.5" max="1.5"/>
@@ -194,8 +194,8 @@
 		<!--SHIP: S/M/L/XL Smuggler (stealth/blockade runner refit — 100% contraband concealment & low radar signature, reduced combat utility)-->
 		<drag ware="mod_ship_scufflekerfuffle_smuggler" quality="3" min="0.6" max="0.6">
 			<bonus chance="1.0" max="6">
-				<cargoconcealment min="1.0" max="1.0"/>
-				<radarvisibility min="0.1" max="0.1"/>
+				<hidecargochance min="1.0" max="1.0"/>
+				<radarcloak min="-0.9" max="-0.9"/>
 				<maxhull min="1.5" max="1.5"/>
 				<radarrange min="1.5" max="1.5"/>
 				<regiondamage min="0.0" max="0.0"/>
@@ -211,14 +211,13 @@
 				<regiondamage min="0.0" max="0.0"/>
 				<countermeasurecapacity min="20" max="20"/>
 				<deployablecapacity min="30" max="30"/>
-				<heat min="0.01" max="0.01"/>
 			</bonus>
 		</drag>
 
 		<!--SHIP: S/M Stealth Bomber (low radar signature + expanded torpedo/missile magazine)-->
 		<drag ware="mod_ship_scufflekerfuffle_bomber_sm" quality="3" min="0.6" max="0.6">
 			<bonus chance="1.0" max="6">
-				<radarvisibility min="0.1" max="0.1"/>
+				<radarcloak min="-0.9" max="-0.9"/>
 				<maxhull min="1.25" max="1.25"/>
 				<radarrange min="1.5" max="1.5"/>
 				<regiondamage min="0.0" max="0.0"/>
@@ -231,7 +230,7 @@
 	<!--SHields are still boring, so there's only one variant here.-->
 	<add sel="/equipmentmods/shield">
 		<!--SHIELD: Fast-Cycling AI Interceptor Shield (keeps 3.0x capacity, refills between slashing passes)-->
-		<capacity ware="mod_shield_scufflekerfuffle" quality="3" min="3.0" max="3.0">
+		<capacity ware="mod_shield_scufflekerfuffle_v2" quality="3" min="3.0" max="3.0">
 			<bonus chance="1.0" max="2">
 				<rechargerate min="10.0" max="10.0"/>
 				<rechargedelay min="0.01" max="0.01"/>

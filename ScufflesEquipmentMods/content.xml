@@ -1,14 +1,15 @@
-<?xml version="1.0"?>
-<content id="ScuffleEquipmentMods" name="Scuffle's Equipment Mods" description="Adds easy-to-build and slightly overpowered mods to the game." author="Scuffle Kerfuffle" version="510" date="2022-04-17" save="0">
-  <text language="7" name="Модификации оборудования Scuffle" description="Добавляет в игру легкие в сборке и слегка перегруженные моды." author="Scuffle Kerfuffle" />
-  <text language="33" name="Modifications de l'équipement de Scuffle" description="Ajoute des mods faciles à construire et légèrement surpuissants au jeu." author="Scuffle Kerfuffle" />
-  <text language="34" name="Mods de equipo de Scuffle" description="Agrega modificaciones fáciles de construir y ligeramente dominadas al juego." author="Scuffle Kerfuffle" />
-  <text language="39" name="Modifiche alle apparecchiature di Scuffle" description="Aggiunge mod facili da costruire e leggermente potenziate al gioco." author="Scuffle Kerfuffle" />
-  <text language="44" name="Scuffle's Equipment Mods" description="Adds easy-to-build and slightly overpowered mods to the game." author="Scuffle Kerfuffle" />
-  <text language="49" name="Modifikationen der Ausrüstung von Scuffle" description="Fügt dem Spiel einfach zu bauende und leicht übermächtige Mods hinzu." author="Scuffle Kerfuffle" />
-  <text language="55" name="Mods de equipamento do Scuffle" description="Adiciona mods fáceis de construir e ligeiramente dominados ao jogo." author="Scuffle Kerfuffle"/>
-  <text language="81" name="シャッフルの装備変更" description="ビルドが簡単で、わずかに強力なモッドをゲームに追加します。" author="Scuffle Kerfuffle" />
-  <text language="82" name="Scuffle의 장비 개조" description="제작하기 쉽고 약간 강력해진 모드를 게임에 추가합니다." author="Scuffle Kerfuffle" />
-  <text language="86" name="Scuffle的设备修改" description="向游戏中添加易于构建且略微过大的mod。" author="Scuffle Kerfuffle" />
-  <text language="88" name="Scuffle的設備修改" description="向遊戲中添加易於構建且略微過大的mod。" author="Scuffle Kerfuffle" />
+<?xml version="1.0" encoding="utf-8"?>
+<content id="ScuffleEquipmentMods" name="Scuffle's OP Equipment Mods" description="Adds powerful, easy-to-craft equipment modifications that can be automatically applied when building ships, plus an optional instant unlock in the extension menu." author="Scuffle Kerfuffle" version="901" date="2026-12-28" save="0">
+	<dependency id="sn_mod_support_apis" optional="false" name="SirNukes Mod Support APIs" />
+	<text language="7" name="OP-модификации оборудования Scuffle" description="Добавляет мощные и простые в изготовлении модификации оборудования, которые можно автоматически применять при постройке кораблей, а также опциональную мгновенную разблокировку в меню дополнений." author="Scuffle Kerfuffle" />
+	<text language="33" name="Modifications d'équipement OP de Scuffle" description="Ajoute des modifications d'équipement puissantes et faciles à fabriquer pouvant être appliquées automatiquement lors de la construction des vaisseaux, ainsi qu'un déverrouillage instantané optionnel dans le menu des extensions." author="Scuffle Kerfuffle" />
+	<text language="34" name="Modificaciones de equipamiento OP de Scuffle" description="Añade modificaciones de equipamiento potentes y fáciles de fabricar que pueden aplicarse automáticamente al construir naves, además de un desbloqueo instantáneo opcional en el menú de extensiones." author="Scuffle Kerfuffle" />
+	<text language="39" name="Modifiche all'equipaggiamento OP di Scuffle" description="Aggiunge modifiche all'equipaggiamento potenti e facili da creare che possono essere applicate automaticamente durante la costruzione delle navi, oltre a uno sblocco istantaneo opzionale nel menu delle estensioni." author="Scuffle Kerfuffle" />
+	<text language="44" name="Scuffle's OP Equipment Mods" description="Adds powerful, easy-to-craft equipment modifications that can be automatically applied when building ships, plus an optional instant unlock in the extension menu." author="Scuffle Kerfuffle" />
+	<text language="49" name="Scuffles OP-Ausrüstungsmodifikationen" description="Fügt leistungsstarke, leicht herzustellende Ausrüstungsmodifikationen hinzu, die beim Schiffsbau automatisch angewendet werden können, sowie eine optionale Sofort-Freischaltung im Erweiterungsmenü." author="Scuffle Kerfuffle" />
+	<text language="55" name="Modificações de Equipamento OP de Scuffle" description="Adiciona modificações de equipamento poderosas e fáceis de fabricar que podem ser aplicadas automaticamente ao construir naves, além de um desbloqueio instantâneo opcional no menu de extensões." author="Scuffle Kerfuffle" />
+	<text language="81" name="ScuffleのOP装備モディフィケーション" description="強力で製作しやすい装備モディフィケーションを追加し、艦船の建造時に自動適用できるほか、拡張機能メニューからのオプションの即時アンロックも備えています。" author="Scuffle Kerfuffle" />
+	<text language="82" name="Scuffle의 OP 장비 개조" description="강력하고 제작하기 쉬운 장비 개조를 추가하며, 함선 건조 시 자동으로 적용할 수 있고 확장 기능 메뉴에서 선택적 즉시 잠금 해제를 지원합니다." author="Scuffle Kerfuffle" />
+	<text language="86" name="Scuffle 的强力装备改装" description="添加强大且易于制造的装备改装，可在建造飞船时自动应用，并在扩展菜单中提供可选的即时解锁功能。" author="Scuffle Kerfuffle" />
+	<text language="88" name="Scuffle 的強力裝備改裝" description="新增強大且易於製造的裝備改裝，可在建造船艦時自動套用，並在擴充功能選單中提供可選的即時解鎖功能。" author="Scuffle Kerfuffle" />
 </content>

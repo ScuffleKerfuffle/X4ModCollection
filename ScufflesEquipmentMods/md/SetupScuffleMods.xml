@@ -146,24 +146,57 @@
 				<do_if value="ware.research_mod_shield_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$shield.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$shield" />
 				</do_if>
+
+				<!-- If they previously used the manual unlock button, ensure blueprints stay unlocked -->
+				<do_if value="@player.entity.$scufflesopmods.$unlocked">
+					<signal_cue_instantly cue="ScufflesOpMods_UnlockAll" />
+				</do_if>
 			</actions>
 		</cue>
-
+		
+		<!--This method is called when research is completed.-->
 		<cue name="ScufflesOpMods_CompletionHook" instantiate="true">
 			<conditions>
 				<event_player_production_finished research="true" />
 			</conditions>
 			<actions>
+				<!--If the corresponding research is unlocked and there are blueprints available, add them to the player's inventory.-->
+				<!--Weapons-->
 				<do_if value="ware.research_mod_weapon_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$weapon.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$weapon" />
 				</do_if>
+				<!--Engines-->
 				<do_if value="ware.research_mod_engine_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$engine.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$engine" />
 				</do_if>
+				<!--Ship-->
 				<do_if value="ware.research_mod_ship_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$hull.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$hull" />
 				</do_if>
+				<!--Shields-->
 				<do_if value="ware.research_mod_shield_mk3.research.unlocked and @global.$scufflesopmods.$blueprints.$shield.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$shield" />
+				</do_if>
+			</actions>
+		</cue>
+
+		<!-- New Helper Cue: Unlocks all Scuffle blueprints immediately. Intended to be used with the corresponding menu button in the SirNukes' menu. -->
+		<cue name="ScufflesOpMods_UnlockAll" instantiate="true">
+			<conditions>
+				<event_cue_signalled />
+			</conditions>
+			<actions>
+				<set_value name="player.entity.$scufflesopmods.$unlocked" exact="true" />
+				<do_if value="@global.$scufflesopmods.$blueprints.$weapon.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$weapon" />
+				</do_if>
+				<do_if value="@global.$scufflesopmods.$blueprints.$engine.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$engine" />
+				</do_if>
+				<do_if value="@global.$scufflesopmods.$blueprints.$hull.count">
+					<add_blueprints wares="global.$scufflesopmods.$blueprints.$hull" />
+				</do_if>
+				<do_if value="@global.$scufflesopmods.$blueprints.$shield.count">
 					<add_blueprints wares="global.$scufflesopmods.$blueprints.$shield" />
 				</do_if>
 			</actions>

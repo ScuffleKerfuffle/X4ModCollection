@@ -1,34 +1,37 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="88">
-  <page id="8675309" voice="no">
-    <t id="1">Scuffle 的舊表面部件模組</t>
-    <t id="2">Scuffle 的舊採礦模組</t>
-    <t id="3">Scuffle 的舊傷害模組</t>
-    <t id="4">Scuffle 的舊引擎模組</t>
-    <t id="5">Scuffle 的舊艦船模組</t>
-    <t id="6">Scuffle 的舊護盾模組</t>
-    <t id="7">Scuffle 的 OP 裝備模組</t>
-    <t id="8">在玩家艦船建造完成時自動套用改裝。</t>
-    <t id="9">%s %s 艦船</t>
-    <t id="10">建造時自動套用模組</t>
-    <t id="11">勾選以啟用艦船建造時自動套用模組。</t>
-    <t id="12">要套用的改裝</t>
-    <t id="13">套用所選改裝。</t>
-    <t id="14">--- 不安裝改裝 ---</t>
-    <t id="15">建造艦船</t>
-    <t id="16">戰鬥與輔助艦船 %s</t>
-    <t id="17">採礦與回收艦船 %s</t>
-    <t id="18">貿易艦船 %s</t>
-    <t id="19">Scuffle 的光束武器模組</t>
-    <t id="20">Scuffle 的投射武器模組</t>
-    <t id="21">Scuffle 的光束子系統停用模組</t>
-    <t id="22">Scuffle 的投射子系統停用模組</t>
-    <t id="23">Scuffle 的採礦雷射模組</t>
-    <t id="24">Scuffle 的高速引擎模組</t>
-    <t id="25">Scuffle 的先鋒主力艦船體模組</t>
-    <t id="26">Scuffle 的走私者匿蹤船體模組</t>
-    <t id="27">Scuffle 的 S/M 戰鬥船體模組</t>
-    <t id="28">Scuffle 的 S/M 匿蹤轟炸機船體模組</t>
-    <t id="29">Scuffle 的快速回充護盾模組</t>
-  </page>
+	<page id="8675309" voice="no">
+		<t id="1">Scuffle 的舊版表面元件改裝</t>
+		<t id="2">Scuffle 的舊版採礦改裝</t>
+		<t id="3">Scuffle 的舊版傷害改裝</t>
+		<t id="4">Scuffle 的舊版引擎改裝</t>
+		<t id="5">Scuffle 的舊版船體改裝</t>
+		<t id="6">Scuffle 的舊版護盾改裝</t>
+		<t id="7">Scuffle 的強力裝備改裝</t>
+		<t id="8">建造己方陣營船艦時自動套用所選裝備改裝。</t>
+		<t id="9">%s %s 船艦</t>
+		<t id="10">建造時自動套用改裝</t>
+		<t id="11">勾選後，在建造此級別船艦時自動套用所選改裝。</t>
+		<t id="12">要套用的改裝</t>
+		<t id="13">套用所選改裝。</t>
+		<t id="14">--- 不安裝改裝 ---</t>
+		<t id="15">建造船</t>
+		<t id="16">%s 戰鬥與輔助船</t>
+		<t id="17">%s 採礦與打撈船</t>
+		<t id="18">%s 貿易船</t>
+		<t id="19">Scuffle 的陽炎槍</t>
+		<t id="20">Scuffle 的磁軌風暴</t>
+		<t id="21">Scuffle 的手術刀</t>
+		<t id="22">Scuffle 的癱瘓者</t>
+		<t id="23">Scuffle 的勘探者</t>
+		<t id="24">Scuffle 的後燃器</t>
+		<t id="25">Scuffle 的主宰</t>
+		<t id="26">Scuffle 的幻影</t>
+		<t id="27">Scuffle 的獵鷹</t>
+		<t id="28">Scuffle 的幽靈</t>
+		<t id="29">Scuffle 的永續壁壘</t>
+		<t id="30">解鎖裝備改裝</t>
+		<t id="31">立即解鎖所有 Scuffle 的強力裝備改裝，無需進行研究。</t>
+		<t id="32">裝備改裝已解鎖</t>
+	</page>
 </language>

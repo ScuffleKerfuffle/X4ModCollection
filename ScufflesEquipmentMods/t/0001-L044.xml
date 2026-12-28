@@ -1,34 +1,37 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <language id="44">
-  <page id="8675309" voice="no">
-    <t id="1">Scuffle's OLD Surface Element Mod</t>
-    <t id="2">Scuffle's OLD Mining Mod</t>
-    <t id="3">Scuffle's OLD Damage Mod</t>
-    <t id="4">Scuffle's OLD Engine Mod</t>
-    <t id="5">Scuffle's OLD Ship Mod</t>
-    <t id="6">Scuffle's OLD Shield Mod</t>
-    <t id="7">Scuffle's OP Equipment Mods</t>
-    <t id="8">Automatically applies modifications when player ships were built.</t>
-    <t id="9">%s %s ships</t>
-    <t id="10">Auto-apply Mods on Build</t>
-    <t id="11">Check to enable auto-Auto-apply Mods on Build to ships.</t>
-    <t id="12">Modifications to apply</t>
-    <t id="13">Applies the selected modifications.</t>
-    <t id="14">--- Do not install modification ---</t>
-    <t id="15">Builder ships</t>
-    <t id="16">Combat &amp; Aux. %s ships</t>
-    <t id="17">Miner &amp; Scrapper %s ships</t>
-    <t id="18">Trader %s ships</t>
-    <t id="19">Scuffle's Beam Weapon Mod</t>
-    <t id="20">Scuffle's Projectile Weapon Mod</t>
-    <t id="21">Scuffle's Beam Subsystem Disabler Mod</t>
-    <t id="22">Scuffle's Projectile Subsystem Disabler Mod</t>
-    <t id="23">Scuffle's Mining Laser Mod</t>
-    <t id="24">Scuffle's High-Speed Engine Mod</t>
-    <t id="25">Scuffle's Vanguard Capital Chassis Mod</t>
-    <t id="26">Scuffle's Smuggler Stealth Chassis Mod</t>
-    <t id="27">Scuffle's S/M Combat Chassis Mod</t>
-    <t id="28">Scuffle's S/M Stealth Bomber Chassis Mod</t>
-    <t id="29">Scuffle's Rapid-Recharge Shield Mod</t>
-  </page>
+	<page id="8675309" voice="no">
+		<t id="1">Scuffle's OLD Surface Element Modification</t>
+		<t id="2">Scuffle's OLD Mining Modification</t>
+		<t id="3">Scuffle's OLD Damage Modification</t>
+		<t id="4">Scuffle's OLD Engine Modification</t>
+		<t id="5">Scuffle's OLD Hull Modification</t>
+		<t id="6">Scuffle's OLD Shield Modification</t>
+		<t id="7">Scuffle's OP Equipment Mods</t>
+		<t id="8">Automatically applies selected equipment modifications when your ships are built.</t>
+		<t id="9">%s %s Ships</t>
+		<t id="10">Auto-Apply Modifications on Build</t>
+		<t id="11">Enable to automatically apply selected modifications when building ships of this class.</t>
+		<t id="12">Modifications to Apply</t>
+		<t id="13">Applies the selected modifications.</t>
+		<t id="14">--- No Modification ---</t>
+		<t id="15">Builder Ships</t>
+		<t id="16">%s Combat &amp; Auxiliary Ships</t>
+		<t id="17">%s Mining &amp; Salvage Ships</t>
+		<t id="18">%s Trading Ships</t>
+		<t id="19">Scuffle's Sunlance</t>
+		<t id="20">Scuffle's Railstorm</t>
+		<t id="21">Scuffle's Scalpel</t>
+		<t id="22">Scuffle's Kneecapper</t>
+		<t id="23">Scuffle's Prospector</t>
+		<t id="24">Scuffle's Afterburner</t>
+		<t id="25">Scuffle's Juggernaut</t>
+		<t id="26">Scuffle's Phantom</t>
+		<t id="27">Scuffle's Hawk</t>
+		<t id="28">Scuffle's Wraith</t>
+		<t id="29">Scuffle's Dynamo</t>
+		<t id="30">Unlock Equipment Modifications</t>
+		<t id="31">Immediately unlocks all of Scuffle's OP Equipment Mods. No research required.</t>
+		<t id="32">Equipment Modifications Unlocked</t>
+	</page>
 </language>

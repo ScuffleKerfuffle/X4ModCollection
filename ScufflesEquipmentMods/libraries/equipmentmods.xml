@@ -159,8 +159,27 @@
 	<add sel="/equipmentmods/engine">
 		<!-- This new engine mod is tuned down to allow AI to use it effectively. Further, it is meant to be paired with the new ship chassis mods.
 		Without them, the top speed ends up being pretty low, but combined with the chassi mods, the total mutliplier is about 2.5, which is the sweet
-		spot for AI to handle braking in time, while still being incredibly fast. Oh, and the turn and strafe thrust changes will make ships SNAPPY.-->
+		spot for AI to handle braking in time, while still being incredibly fast. Oh, and the strafe thrust changes will make ships SNAPPY.-->
 		<travelthrust ware="mod_engine_scufflekerfuffle_v2" quality="3" min="1.5" max="1.5">
+			<bonus chance="1.0" max="9">
+				<forwardthrust min="1.5" max="1.5"/>
+				<travelstartthrust min="1.5" max="1.5"/>
+				<travelattacktime min="0.4" max="0.4"/>
+				<travelchargetime min="0.1" max="0.1"/>				
+				<strafethrust min="1.5" max="1.5"/>
+				<strafeacc min="1.2" max="1.2"/>
+				<boostthrust min="2.0" max="2.0"/>
+				<boostacc min="2.0" max="2.0"/>
+				<boostduration min="2.0" max="2.0"/>
+			</bonus>
+		</travelthrust>
+	</add>
+	
+	<add sel="/equipmentmods/engine">
+		<!-- This new engine mod is tuned down to allow AI to use it effectively. Further, it is meant to be paired with the new ship chassis mods.
+		Without them, the top speed ends up being pretty low, but combined with the chassi mods, the total mutliplier is about 2.5, which is the sweet
+		spot for AI to handle braking in time, while still being incredibly fast. Oh, and the turn and strafe thrust changes will make ships SNAPPY.-->
+		<travelthrust ware="mod_engine_scufflekerfuffle_v2_xl" quality="3" min="1.5" max="1.5">
 			<bonus chance="1.0" max="10">
 				<forwardthrust min="1.5" max="1.5"/>
 				<travelstartthrust min="1.5" max="1.5"/>
@@ -168,7 +187,7 @@
 				<travelchargetime min="0.1" max="0.1"/>
 				<rotationthrust min="2.0" max="2.0"/>
 				<strafethrust min="1.5" max="1.5"/>
-				<strafeacc min="2.0" max="2.0"/>
+				<strafeacc min="1.4" max="1.4"/>
 				<boostthrust min="2.0" max="2.0"/>
 				<boostacc min="2.0" max="2.0"/>
 				<boostduration min="2.0" max="2.0"/>

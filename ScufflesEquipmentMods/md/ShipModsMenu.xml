@@ -13,14 +13,14 @@
 				<signal_cue_instantly cue="md.Simple_Menu_API.Register_Options_Menu"
 					param="table[
 								  $id      = 'scuffle_mod_menu',
-								  $title   = {8675309,7},
+								  $title   = {8675309,1},
 								  $onOpen  = Create_Scuffle_Equipment_Menu,
 								  $columns = 3,
 								]" />
 				<reset_cue cue="this" />
 			</actions>
 		</cue>
-		
+
 		<!--Note that this cue name must match the $onOpen parameter above-->
 		<cue name="Create_Scuffle_Equipment_Menu"
 			instantiate="true"
@@ -36,37 +36,38 @@
 					param="table[
 								  $col     = 1,
 								  $colSpan = 3,
-								  $text    = {8675309,8}
+								  $text    = {8675309,2}
 								]" />
 
 				<!-- Unlock Equipment Modifications Button Row -->
 				<signal_cue_instantly cue="md.Simple_Menu_API.Add_Row" />
-				
+
 				<!--Checks whether the button has been pressed for this save.-->
 				<do_if value="not @player.entity.$scufflesopmods.$unlocked">
 					<!--Creates the button. Note that the onClick must match the cue name.
 						I made it unique as a matter of course. Not sure whether it needs to be.-->
 					<signal_cue_instantly cue="md.Simple_Menu_API.Make_Button"
 						param="table[
-									  $col           = 1,
-									  $colSpan       = 3,
-									  $text          = {8675309,30},
-									  $mouseOverText = {8675309,31},
-									  $onClick       = OnClick_UnlockScuffleEquipmentMods
+										$id            = 'scuffle_mod_button_unlock_mods',
+										$col           = 1,
+										$colSpan       = 3,
+										$height        = 25,
+										$text          = table[ $text = {8675309,13}, $halign = 'center' ],
+										$mouseOverText = {8675309,14},
+										$echo          = table[$action = 'unlock_mods'],
+										$onClick       = OnClick_UnlockScuffleEquipmentMods
 									]" />
 				</do_if>
 				<do_else>
-					<!--Displays text indicating the mods are already unlocked.
-						Only displays if $unlocked is true.-->
 					<signal_cue_instantly cue="md.Simple_Menu_API.Make_Text"
 						param="table[
-									  $col     = 1,
-									  $colSpan = 3,
-									  $text    = '{8675309,32}',
-									  $color   = 'Helper.color.green'
+										$col     = 1,
+										$colSpan = 3,
+										$text    = {8675309,15},
+										$color   = 'Helper.color.green'
 									]" />
 				</do_else>
-				
+
 				<!-- This whole piece is to create the menu items for each role and size combination.
 					 When selected (and the box is checked), new ships built matching that role and size
 					 will automatically have the selected mods applied.-->
@@ -80,7 +81,7 @@
 							param="table[$role = $role, $size = $size]" />
 						<signal_cue_instantly cue="md.Simple_Menu_API.Add_Row" />
 						<signal_cue_instantly cue="md.Simple_Menu_API.Make_Text"
-							param="table[$col = 1, $text = {8675309,10}]" />
+							param="table[$col = 1, $text = {8675309,4}]" />
 						<signal_cue_instantly cue="md.Simple_Menu_API.Make_CheckBox"
 							param="table[
 										  $id = 'scuffle_mod_Checkbox_Fit_Combat_XL',
@@ -89,7 +90,7 @@
 										  $colSpan = 2,
 										  $width = 'Helper.standardButtonHeight',
 										  $height = 'Helper.standardButtonHeight',
-										  $mouseOverText = {8675309,11},
+										  $mouseOverText = {8675309,5},
 										  $echo = table[$role = $role, $size = $size],
 										  $onClick = OnChange_Fitting
 										]" />
@@ -97,11 +98,11 @@
 							<signal_cue_instantly cue="md.Simple_Menu_API.Add_Row" />
 							<do_if value="$component" exact="'$engine'">
 								<signal_cue_instantly cue="md.Simple_Menu_API.Make_Text"
-									param="table[$col = 1, $text = {8675309,12}]" />
+									param="table[$col = 1, $text = {8675309,6}]" />
 							</do_if>
 							<create_list name="$options" />
 							<append_to_list name="$options"
-								exact="table[$text={8675309,14}]" />
+								exact="table[$text={8675309,8}]" />
 							<append_list_elements name="$options" other="$mods" />
 							<signal_cue_instantly cue="md.Simple_Menu_API.Make_Dropdown"
 								param="table[
@@ -109,7 +110,7 @@
 											  $colSpan = 2,
 											  $options = $options,
 											  $startOption = player.entity.$scufflesopmods.{$role}.{$size}.$mods.{$component},
-											  $mouseOverText = {8675309,12},
+											  $mouseOverText = {8675309,6},
 											  $echo = table[
 															  $role      = $role,
 															  $size      = $size,
@@ -128,15 +129,15 @@
 				<event_cue_signalled />
 			</conditions>
 			<actions>
-				<set_value name="$role" exact="{8675309,16}" />
+				<set_value name="$role" exact="{8675309,10}" />
 				<do_if value="event.param.$role" exact="'$builder'">
-					<set_value name="$role" exact="{8675309,15}" />
+					<set_value name="$role" exact="{8675309,9}" />
 				</do_if>
 				<do_elseif value="event.param.$role" exact="'$mining'">
-					<set_value name="$role" exact="{8675309,17}" />
+					<set_value name="$role" exact="{8675309,11}" />
 				</do_elseif>
 				<do_elseif value="event.param.$role" exact="'$trading'">
-					<set_value name="$role" exact="{8675309,18}" />
+					<set_value name="$role" exact="{8675309,12}" />
 				</do_elseif>
 				<set_value name="$size" exact="'XL'" />
 				<do_if value="event.param.$size" exact="'$l'">
@@ -181,7 +182,6 @@
 			</conditions>
 			<actions>
 				<signal_cue_instantly cue="md.SetupScuffleMods.ScufflesOpMods_UnlockAll" />
-				<play_sound sound="'ui_btn_click'" />
 				<signal_cue_instantly cue="md.Simple_Menu_API.Refresh_Menu" />
 			</actions>
 		</cue>

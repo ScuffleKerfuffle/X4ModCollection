@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <content id="ScuffleEquipmentMods" name="Scuffle's OP Equipment Mods" description="Adds powerful, easy-to-craft equipment modifications that can be automatically applied when building ships, plus an optional instant unlock in the extension menu." author="Scuffle Kerfuffle" version="901" date="2026-12-28" save="0">
-	<dependency id="sn_mod_support_apis" optional="false" name="SirNukes Mod Support APIs" />
+	<dependency id="sn_mod_support_apis" optional="true" name="SirNukes Mod Support APIs" />
 	<text language="7" name="OP-модификации оборудования Scuffle" description="Добавляет мощные и простые в изготовлении модификации оборудования, которые можно автоматически применять при постройке кораблей, а также опциональную мгновенную разблокировку в меню дополнений." author="Scuffle Kerfuffle" />
 	<text language="33" name="Modifications d'équipement OP de Scuffle" description="Ajoute des modifications d'équipement puissantes et faciles à fabriquer pouvant être appliquées automatiquement lors de la construction des vaisseaux, ainsi qu'un déverrouillage instantané optionnel dans le menu des extensions." author="Scuffle Kerfuffle" />
 	<text language="34" name="Modificaciones de equipamiento OP de Scuffle" description="Añade modificaciones de equipamiento potentes y fáciles de fabricar que pueden aplicarse automáticamente al construir naves, además de un desbloqueo instantáneo opcional en el menú de extensiones." author="Scuffle Kerfuffle" />
